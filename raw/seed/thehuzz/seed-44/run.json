@@ -1,0 +1,22 @@
+{
+  "command": "run",
+  "seed": 44,
+  "workers": 1,
+  "mode": "thehuzz",
+  "seconds": null,
+  "tests": null,
+  "continuous": true,
+  "sim_timeout": 300,
+  "gamma": 0.0,
+  "id": "continuous-tKgyFLLJ",
+  "batch_size": 4,
+  "nop_points": {
+    "line": 3657,
+    "branch": 5338,
+    "cond": 14793,
+    "fsm": 43,
+    "tgl": 40179
+  },
+  "total_points": 398450,
+  "dqn_schedule_tests": 100000
+}

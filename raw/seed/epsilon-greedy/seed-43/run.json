@@ -1,0 +1,23 @@
+{
+  "command": "run",
+  "seed": 43,
+  "workers": 1,
+  "mode": "mabfuzz",
+  "mab_policy": "epsilon-greedy",
+  "seconds": null,
+  "tests": null,
+  "continuous": true,
+  "sim_timeout": 300,
+  "gamma": 0.0,
+  "id": "continuous-QqHRkqWY",
+  "batch_size": 4,
+  "nop_points": {
+    "line": 3656,
+    "branch": 5337,
+    "cond": 14791,
+    "fsm": 43,
+    "tgl": 40155
+  },
+  "total_points": 398450,
+  "dqn_schedule_tests": 100000
+}

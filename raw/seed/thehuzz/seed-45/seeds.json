@@ -1,0 +1,18 @@
+[
+  {
+    "name": "seed-0000.hex",
+    "sha256": "835c9a86befe7f963d7e1699e60f99f9a753a33cc7724c90e408d405aa09aba5"
+  },
+  {
+    "name": "seed-0001.hex",
+    "sha256": "560be895be7d0dc6e009fe130cec7f90df3b0aa9bef9cffc11a40364f9b18816"
+  },
+  {
+    "name": "seed-0002.hex",
+    "sha256": "042b737da9f5c62a8567e77594a2110d73e9f1499bfcae471e025824c92be44f"
+  },
+  {
+    "name": "seed-0003.hex",
+    "sha256": "cb74438f1e96c465d9c0a359a1fc7521b0fb18782faf3b8601708dfc49ce042f"
+  }
+]

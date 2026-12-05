@@ -1,0 +1,9 @@
+{
+  "scope": "Post-run inspection of shared environment and current template",
+  "python": "3.11.13",
+  "torch": "2.9.1+cpu",
+  "numpy": "2.4.6",
+  "mab_checkout_head": "8c4578f013a148a651e8a75e4a7280cf848c7fbc",
+  "template": "simv-chipyard-CVA6Config",
+  "template_sha256": "71d22aee42ed0573feb9e3e31a45ae9876e5dcf7ce1713ba1ee056e8c40e7e61"
+}

@@ -1,0 +1,1671 @@
+[0.41 sec] Loaded 4 input seeds | Total testcases = 4
+[59.31 sec] Testcases to mutate: Interesting:[] | Just generated: [[0, 3], [1, 4], [2, 4], [3, 0]]
+[59.95 sec] Mutation done | Total testcases = 15
+[115.33 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[115.36 sec] Mutation done | Total testcases = 15
+[165.34 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[165.46 sec] Mutation done | Total testcases = 15
+[167.35 sec] Generated 1 testcases | Total testcases = 16
+[220.06 sec] Testcases to mutate: Interesting:[] | Just generated: [[15, 1]]
+[220.14 sec] Mutation done | Total testcases = 17
+[229.68 sec] Generated 3 testcases | Total testcases = 20
+[281.59 sec] Testcases to mutate: Interesting:[] | Just generated: [[17, 1], [18, 1], [19, 3]]
+[282.34 sec] Mutation done | Total testcases = 25
+[331.34 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[331.44 sec] Mutation done | Total testcases = 25
+[341.6 sec] Generated 3 testcases | Total testcases = 28
+[396.14 sec] Testcases to mutate: Interesting:[] | Just generated: [[25, 1], [26, 1], [27, 3]]
+[397.22 sec] Mutation done | Total testcases = 33
+[450.76 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[450.83 sec] Mutation done | Total testcases = 33
+[460.05 sec] Generated 3 testcases | Total testcases = 36
+[510.58 sec] Testcases to mutate: Interesting:[] | Just generated: [[33, 3], [34, 4], [35, 4]]
+[513.23 sec] Mutation done | Total testcases = 47
+[573.97 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[574.06 sec] Mutation done | Total testcases = 47
+[622.82 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[622.87 sec] Mutation done | Total testcases = 47
+[627.37 sec] Generated 1 testcases | Total testcases = 48
+[676.02 sec] Testcases to mutate: Interesting:[] | Just generated: [[47, 2]]
+[676.94 sec] Mutation done | Total testcases = 50
+[685.5 sec] Generated 2 testcases | Total testcases = 52
+[733.29 sec] Testcases to mutate: Interesting:[] | Just generated: [[50, 3], [51, 1]]
+[733.84 sec] Mutation done | Total testcases = 56
+[787.83 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[787.85 sec] Mutation done | Total testcases = 56
+[801.8 sec] Generated 4 testcases | Total testcases = 60
+[853.51 sec] Testcases to mutate: Interesting:[] | Just generated: [[56, 2], [57, 2], [58, 0], [59, 1]]
+[854.16 sec] Mutation done | Total testcases = 65
+[910.03 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[910.06 sec] Mutation done | Total testcases = 65
+[918.92 sec] Generated 3 testcases | Total testcases = 68
+[967.83 sec] Testcases to mutate: Interesting:[] | Just generated: [[65, 2], [66, 4], [67, 4]]
+[968.59 sec] Mutation done | Total testcases = 78
+[1018.79 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[1018.81 sec] Mutation done | Total testcases = 78
+[1066.17 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[1066.23 sec] Mutation done | Total testcases = 78
+[1073.73 sec] Generated 2 testcases | Total testcases = 80
+[1123.59 sec] Testcases to mutate: Interesting:[] | Just generated: [[78, 0], [79, 1]]
+[1123.9 sec] Mutation done | Total testcases = 81
+[1132.95 sec] Generated 3 testcases | Total testcases = 84
+[1183.98 sec] Testcases to mutate: Interesting:[] | Just generated: [[81, 3], [82, 2], [83, 1]]
+[1184.74 sec] Mutation done | Total testcases = 90
+[1237.69 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[1237.79 sec] Mutation done | Total testcases = 90
+[1246.07 sec] Generated 2 testcases | Total testcases = 92
+[1324.21 sec] Testcases to mutate: Interesting:[] | Just generated: [[90, 4], [91, 1]]
+[1327.37 sec] Mutation done | Total testcases = 97
+[1425.92 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[1426.34 sec] Mutation done | Total testcases = 97
+[1452.0 sec] Generated 3 testcases | Total testcases = 100
+[1541.6 sec] Testcases to mutate: Interesting:[] | Just generated: [[97, 0], [98, 0], [99, 2]]
+[1542.39 sec] Mutation done | Total testcases = 102
+[1552.36 sec] Generated 2 testcases | Total testcases = 104
+[1622.03 sec] Testcases to mutate: Interesting:[] | Just generated: [[102, 2], [103, 3]]
+[1625.36 sec] Mutation done | Total testcases = 109
+[1704.62 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[1704.66 sec] Mutation done | Total testcases = 109
+[1728.52 sec] Generated 3 testcases | Total testcases = 112
+[1808.03 sec] Testcases to mutate: Interesting:[] | Just generated: [[109, 4], [110, 2], [111, 0]]
+[1814.34 sec] Mutation done | Total testcases = 118
+[1891.2 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[1891.22 sec] Mutation done | Total testcases = 118
+[1901.8 sec] Generated 2 testcases | Total testcases = 120
+[1984.56 sec] Testcases to mutate: Interesting:[] | Just generated: [[118, 3], [119, 2]]
+[1985.81 sec] Mutation done | Total testcases = 125
+[2034.02 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[2034.09 sec] Mutation done | Total testcases = 125
+[2043.44 sec] Generated 3 testcases | Total testcases = 128
+[2092.87 sec] Testcases to mutate: Interesting:[] | Just generated: [[125, 3], [126, 2], [127, 1]]
+[2093.62 sec] Mutation done | Total testcases = 134
+[2143.99 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[2143.99 sec] Mutation done | Total testcases = 134
+[2150.14 sec] Generated 2 testcases | Total testcases = 136
+[2200.56 sec] Testcases to mutate: Interesting:[] | Just generated: [[134, 4], [135, 0]]
+[2200.85 sec] Mutation done | Total testcases = 140
+[2252.12 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[2252.15 sec] Mutation done | Total testcases = 140
+[2264.11 sec] Generated 4 testcases | Total testcases = 144
+[2314.01 sec] Testcases to mutate: Interesting:[] | Just generated: [[140, 2], [141, 2], [142, 4], [143, 1]]
+[2314.58 sec] Mutation done | Total testcases = 153
+[2366.65 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[2366.67 sec] Mutation done | Total testcases = 153
+[2416.43 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[2416.45 sec] Mutation done | Total testcases = 153
+[2425.72 sec] Generated 3 testcases | Total testcases = 156
+[2475.78 sec] Testcases to mutate: Interesting:[] | Just generated: [[153, 3], [154, 2], [155, 1]]
+[2475.92 sec] Mutation done | Total testcases = 162
+[2527.71 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[2527.72 sec] Mutation done | Total testcases = 162
+[2533.14 sec] Generated 2 testcases | Total testcases = 164
+[2598.39 sec] Testcases to mutate: Interesting:[] | Just generated: [[162, 3], [163, 2]]
+[2600.57 sec] Mutation done | Total testcases = 169
+[2679.57 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[2679.74 sec] Mutation done | Total testcases = 169
+[2697.02 sec] Generated 3 testcases | Total testcases = 172
+[2758.06 sec] Testcases to mutate: Interesting:[] | Just generated: [[169, 1], [170, 3], [171, 4]]
+[2762.42 sec] Mutation done | Total testcases = 180
+[2828.86 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[2829.03 sec] Mutation done | Total testcases = 180
+[2908.22 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[2908.45 sec] Mutation done | Total testcases = 180
+[2931.0 sec] Generated 4 testcases | Total testcases = 184
+[3020.21 sec] Testcases to mutate: Interesting:[] | Just generated: [[180, 4], [181, 4], [182, 4], [183, 3]]
+[3025.01 sec] Mutation done | Total testcases = 199
+[3075.15 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[3075.18 sec] Mutation done | Total testcases = 199
+[3126.1 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[3126.13 sec] Mutation done | Total testcases = 199
+[3177.52 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[3177.57 sec] Mutation done | Total testcases = 199
+[3181.12 sec] Generated 1 testcases | Total testcases = 200
+[3232.92 sec] Testcases to mutate: Interesting:[] | Just generated: [[199, 4]]
+[3233.41 sec] Mutation done | Total testcases = 204
+[3286.33 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[3286.47 sec] Mutation done | Total testcases = 204
+[3300.06 sec] Generated 4 testcases | Total testcases = 208
+[3354.52 sec] Testcases to mutate: Interesting:[] | Just generated: [[204, 2], [205, 0], [206, 3], [207, 4]]
+[3356.88 sec] Mutation done | Total testcases = 217
+[3417.42 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[3417.5 sec] Mutation done | Total testcases = 217
+[3470.99 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[3471.12 sec] Mutation done | Total testcases = 217
+[3482.63 sec] Generated 3 testcases | Total testcases = 220
+[3532.78 sec] Testcases to mutate: Interesting:[] | Just generated: [[217, 0], [218, 1], [219, 0]]
+[3532.96 sec] Mutation done | Total testcases = 221
+[3544.17 sec] Generated 3 testcases | Total testcases = 224
+[3598.42 sec] Testcases to mutate: Interesting:[] | Just generated: [[221, 4], [222, 4], [223, 3]]
+[3600.64 sec] Mutation done | Total testcases = 235
+[3652.59 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[3652.78 sec] Mutation done | Total testcases = 235
+[3709.56 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[3709.63 sec] Mutation done | Total testcases = 235
+[3712.49 sec] Generated 1 testcases | Total testcases = 236
+[3763.23 sec] Testcases to mutate: Interesting:[] | Just generated: [[235, 4]]
+[3763.58 sec] Mutation done | Total testcases = 240
+[3814.39 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[3814.4 sec] Mutation done | Total testcases = 240
+[3826.48 sec] Generated 4 testcases | Total testcases = 244
+[3878.45 sec] Testcases to mutate: Interesting:[] | Just generated: [[240, 3], [241, 3], [242, 0], [243, 4]]
+[3879.1 sec] Mutation done | Total testcases = 254
+[3930.19 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[3930.24 sec] Mutation done | Total testcases = 254
+[3981.99 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[3982.03 sec] Mutation done | Total testcases = 254
+[3989.96 sec] Generated 2 testcases | Total testcases = 256
+[4040.17 sec] Testcases to mutate: Interesting:[] | Just generated: [[254, 0], [255, 1]]
+[4040.3 sec] Mutation done | Total testcases = 257
+[4050.03 sec] Generated 3 testcases | Total testcases = 260
+[4104.44 sec] Testcases to mutate: Interesting:[] | Just generated: [[257, 2], [258, 1], [259, 3]]
+[4105.3 sec] Mutation done | Total testcases = 266
+[4161.42 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[4161.44 sec] Mutation done | Total testcases = 266
+[4168.0 sec] Generated 2 testcases | Total testcases = 268
+[4219.63 sec] Testcases to mutate: Interesting:[] | Just generated: [[266, 0], [267, 0]]
+[4219.67 sec] Mutation done | Total testcases = 268
+[4233.96 sec] Generated 4 testcases | Total testcases = 272
+[4282.97 sec] Testcases to mutate: Interesting:[] | Just generated: [[268, 4], [269, 3], [270, 2], [271, 2]]
+[4285.82 sec] Mutation done | Total testcases = 283
+[4337.59 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[4337.61 sec] Mutation done | Total testcases = 283
+[4392.35 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[4392.56 sec] Mutation done | Total testcases = 283
+[4395.86 sec] Generated 1 testcases | Total testcases = 284
+[4447.46 sec] Testcases to mutate: Interesting:[] | Just generated: [[283, 1]]
+[4447.86 sec] Mutation done | Total testcases = 285
+[4465.51 sec] Generated 3 testcases | Total testcases = 288
+[4547.12 sec] Testcases to mutate: Interesting:[] | Just generated: [[285, 0], [286, 3], [287, 0]]
+[4547.35 sec] Mutation done | Total testcases = 291
+[4551.53 sec] Generated 1 testcases | Total testcases = 292
+[4641.91 sec] Testcases to mutate: Interesting:[] | Just generated: [[291, 1]]
+[4642.14 sec] Mutation done | Total testcases = 293
+[4657.41 sec] Generated 3 testcases | Total testcases = 296
+[4736.43 sec] Testcases to mutate: Interesting:[] | Just generated: [[293, 2], [294, 0], [295, 4]]
+[4740.52 sec] Mutation done | Total testcases = 302
+[4806.22 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[4806.28 sec] Mutation done | Total testcases = 302
+[4813.02 sec] Generated 2 testcases | Total testcases = 304
+[4871.54 sec] Testcases to mutate: Interesting:[] | Just generated: [[302, 3], [303, 2]]
+[4871.87 sec] Mutation done | Total testcases = 309
+[4922.11 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[4922.13 sec] Mutation done | Total testcases = 309
+[4932.24 sec] Generated 3 testcases | Total testcases = 312
+[4978.75 sec] Testcases to mutate: Interesting:[] | Just generated: [[309, 3], [310, 2], [311, 0]]
+[4979.31 sec] Mutation done | Total testcases = 317
+[5033.68 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[5033.79 sec] Mutation done | Total testcases = 317
+[5043.31 sec] Generated 3 testcases | Total testcases = 320
+[5107.06 sec] Testcases to mutate: Interesting:[] | Just generated: [[317, 3], [318, 0], [319, 0]]
+[5108.18 sec] Mutation done | Total testcases = 323
+[5112.69 sec] Generated 1 testcases | Total testcases = 324
+[5178.71 sec] Testcases to mutate: Interesting:[] | Just generated: [[323, 0]]
+[5178.96 sec] Mutation done | Total testcases = 324
+[5205.97 sec] Generated 4 testcases | Total testcases = 328
+[5279.9 sec] Testcases to mutate: Interesting:[] | Just generated: [[324, 3], [325, 3], [326, 1], [327, 3]]
+[5286.05 sec] Mutation done | Total testcases = 338
+[5351.77 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[5351.81 sec] Mutation done | Total testcases = 338
+[5398.42 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[5398.5 sec] Mutation done | Total testcases = 338
+[5405.35 sec] Generated 2 testcases | Total testcases = 340
+[5454.0 sec] Testcases to mutate: Interesting:[] | Just generated: [[338, 0], [339, 1]]
+[5454.11 sec] Mutation done | Total testcases = 341
+[5462.75 sec] Generated 3 testcases | Total testcases = 344
+[5513.64 sec] Testcases to mutate: Interesting:[] | Just generated: [[341, 3], [342, 2], [343, 1]]
+[5514.16 sec] Mutation done | Total testcases = 350
+[5566.73 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[5566.76 sec] Mutation done | Total testcases = 350
+[5572.21 sec] Generated 2 testcases | Total testcases = 352
+[5621.42 sec] Testcases to mutate: Interesting:[] | Just generated: [[350, 3], [351, 4]]
+[5622.33 sec] Mutation done | Total testcases = 359
+[5673.08 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[5673.21 sec] Mutation done | Total testcases = 359
+[5676.68 sec] Generated 1 testcases | Total testcases = 360
+[5726.72 sec] Testcases to mutate: Interesting:[] | Just generated: [[359, 3]]
+[5726.85 sec] Mutation done | Total testcases = 363
+[5730.54 sec] Generated 1 testcases | Total testcases = 364
+[5779.53 sec] Testcases to mutate: Interesting:[] | Just generated: [[363, 3]]
+[5779.7 sec] Mutation done | Total testcases = 367
+[5782.98 sec] Generated 1 testcases | Total testcases = 368
+[5859.68 sec] Testcases to mutate: Interesting:[] | Just generated: [[367, 1]]
+[5859.84 sec] Mutation done | Total testcases = 369
+[5869.42 sec] Generated 3 testcases | Total testcases = 372
+[5934.84 sec] Testcases to mutate: Interesting:[] | Just generated: [[369, 3], [370, 3], [371, 2]]
+[5939.76 sec] Mutation done | Total testcases = 380
+[6015.95 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[6015.98 sec] Mutation done | Total testcases = 380
+[6072.09 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[6072.15 sec] Mutation done | Total testcases = 380
+[6085.06 sec] Generated 4 testcases | Total testcases = 384
+[6137.1 sec] Testcases to mutate: Interesting:[] | Just generated: [[380, 1], [381, 3], [382, 3], [383, 3]]
+[6137.63 sec] Mutation done | Total testcases = 394
+[6188.33 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[6188.35 sec] Mutation done | Total testcases = 394
+[6238.95 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[6238.98 sec] Mutation done | Total testcases = 394
+[6244.73 sec] Generated 2 testcases | Total testcases = 396
+[6295.25 sec] Testcases to mutate: Interesting:[] | Just generated: [[394, 1], [395, 4]]
+[6295.58 sec] Mutation done | Total testcases = 401
+[6346.57 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[6346.61 sec] Mutation done | Total testcases = 401
+[6355.92 sec] Generated 3 testcases | Total testcases = 404
+[6405.51 sec] Testcases to mutate: Interesting:[] | Just generated: [[401, 0], [402, 4], [403, 0]]
+[6405.75 sec] Mutation done | Total testcases = 408
+[6456.47 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[6456.51 sec] Mutation done | Total testcases = 408
+[6467.08 sec] Generated 4 testcases | Total testcases = 412
+[6519.44 sec] Testcases to mutate: Interesting:[] | Just generated: [[408, 0], [409, 2], [410, 4], [411, 0]]
+[6519.78 sec] Mutation done | Total testcases = 418
+[6573.96 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[6574.08 sec] Mutation done | Total testcases = 418
+[6582.46 sec] Generated 2 testcases | Total testcases = 420
+[6652.6 sec] Testcases to mutate: Interesting:[] | Just generated: [[418, 3], [419, 3]]
+[6654.6 sec] Mutation done | Total testcases = 426
+[6744.73 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[6745.08 sec] Mutation done | Total testcases = 426
+[6755.23 sec] Generated 2 testcases | Total testcases = 428
+[6818.99 sec] Testcases to mutate: Interesting:[] | Just generated: [[426, 1], [427, 1]]
+[6819.17 sec] Mutation done | Total testcases = 430
+[6825.91 sec] Generated 2 testcases | Total testcases = 432
+[6876.28 sec] Testcases to mutate: Interesting:[] | Just generated: [[430, 3], [431, 0]]
+[6876.52 sec] Mutation done | Total testcases = 435
+[6879.67 sec] Generated 1 testcases | Total testcases = 436
+[6932.5 sec] Testcases to mutate: Interesting:[] | Just generated: [[435, 4]]
+[6932.69 sec] Mutation done | Total testcases = 440
+[6982.86 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[6983.0 sec] Mutation done | Total testcases = 440
+[6995.53 sec] Generated 4 testcases | Total testcases = 444
+[7046.53 sec] Testcases to mutate: Interesting:[] | Just generated: [[440, 1], [441, 3], [442, 1], [443, 4]]
+[7047.49 sec] Mutation done | Total testcases = 453
+[7118.0 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[7118.04 sec] Mutation done | Total testcases = 453
+[7190.14 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[7190.51 sec] Mutation done | Total testcases = 453
+[7206.24 sec] Generated 3 testcases | Total testcases = 456
+[7290.2 sec] Testcases to mutate: Interesting:[] | Just generated: [[453, 2], [454, 0], [455, 4]]
+[7290.87 sec] Mutation done | Total testcases = 462
+[7381.13 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[7381.4 sec] Mutation done | Total testcases = 462
+[7390.2 sec] Generated 2 testcases | Total testcases = 464
+[7455.81 sec] Testcases to mutate: Interesting:[] | Just generated: [[462, 4], [463, 3]]
+[7462.62 sec] Mutation done | Total testcases = 471
+[7550.26 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[7550.47 sec] Mutation done | Total testcases = 471
+[7558.84 sec] Generated 1 testcases | Total testcases = 472
+[7630.05 sec] Testcases to mutate: Interesting:[] | Just generated: [[471, 2]]
+[7630.47 sec] Mutation done | Total testcases = 474
+[7642.24 sec] Generated 2 testcases | Total testcases = 476
+[7708.28 sec] Testcases to mutate: Interesting:[] | Just generated: [[474, 2], [475, 0]]
+[7708.36 sec] Mutation done | Total testcases = 478
+[7716.05 sec] Generated 2 testcases | Total testcases = 480
+[7769.65 sec] Testcases to mutate: Interesting:[] | Just generated: [[478, 0], [479, 0]]
+[7769.69 sec] Mutation done | Total testcases = 480
+[7782.64 sec] Generated 4 testcases | Total testcases = 484
+[7832.24 sec] Testcases to mutate: Interesting:[] | Just generated: [[480, 1], [481, 3], [482, 3], [483, 4]]
+[7833.94 sec] Mutation done | Total testcases = 495
+[7882.68 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[7882.71 sec] Mutation done | Total testcases = 495
+[7936.19 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[7936.24 sec] Mutation done | Total testcases = 495
+[7940.58 sec] Generated 1 testcases | Total testcases = 496
+[7988.82 sec] Testcases to mutate: Interesting:[] | Just generated: [[495, 1]]
+[7988.87 sec] Mutation done | Total testcases = 497
+[7998.76 sec] Generated 3 testcases | Total testcases = 500
+[8050.67 sec] Testcases to mutate: Interesting:[] | Just generated: [[497, 0], [498, 0], [499, 3]]
+[8050.87 sec] Mutation done | Total testcases = 503
+[8053.98 sec] Generated 1 testcases | Total testcases = 504
+[8106.23 sec] Testcases to mutate: Interesting:[] | Just generated: [[503, 3]]
+[8106.41 sec] Mutation done | Total testcases = 507
+[8110.24 sec] Generated 1 testcases | Total testcases = 508
+[8159.15 sec] Testcases to mutate: Interesting:[] | Just generated: [[507, 1]]
+[8159.32 sec] Mutation done | Total testcases = 509
+[8169.91 sec] Generated 3 testcases | Total testcases = 512
+[8217.31 sec] Testcases to mutate: Interesting:[] | Just generated: [[509, 2], [510, 2], [511, 0]]
+[8217.66 sec] Mutation done | Total testcases = 516
+[8269.43 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[8269.46 sec] Mutation done | Total testcases = 516
+[8281.57 sec] Generated 4 testcases | Total testcases = 520
+[8331.72 sec] Testcases to mutate: Interesting:[] | Just generated: [[516, 4], [517, 2], [518, 0], [519, 0]]
+[8332.28 sec] Mutation done | Total testcases = 526
+[8382.12 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[8382.15 sec] Mutation done | Total testcases = 526
+[8387.89 sec] Generated 2 testcases | Total testcases = 528
+[8435.66 sec] Testcases to mutate: Interesting:[] | Just generated: [[526, 3], [527, 1]]
+[8435.93 sec] Mutation done | Total testcases = 532
+[8487.21 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[8487.23 sec] Mutation done | Total testcases = 532
+[8500.12 sec] Generated 4 testcases | Total testcases = 536
+[8551.54 sec] Testcases to mutate: Interesting:[] | Just generated: [[532, 2], [533, 1], [534, 2], [535, 3]]
+[8551.92 sec] Mutation done | Total testcases = 544
+[8602.63 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[8602.7 sec] Mutation done | Total testcases = 544
+[8653.59 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[8653.65 sec] Mutation done | Total testcases = 544
+[8666.05 sec] Generated 4 testcases | Total testcases = 548
+[8715.35 sec] Testcases to mutate: Interesting:[] | Just generated: [[544, 3], [545, 3], [546, 1], [547, 1]]
+[8716.0 sec] Mutation done | Total testcases = 556
+[8765.63 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[8765.65 sec] Mutation done | Total testcases = 556
+[8818.2 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[8818.22 sec] Mutation done | Total testcases = 556
+[8831.59 sec] Generated 4 testcases | Total testcases = 560
+[8880.68 sec] Testcases to mutate: Interesting:[] | Just generated: [[556, 2], [557, 2], [558, 1], [559, 0]]
+[8881.07 sec] Mutation done | Total testcases = 565
+[8931.4 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[8931.63 sec] Mutation done | Total testcases = 565
+[8948.0 sec] Generated 3 testcases | Total testcases = 568
+[9030.5 sec] Testcases to mutate: Interesting:[] | Just generated: [[565, 3], [566, 3], [567, 3]]
+[9031.99 sec] Mutation done | Total testcases = 577
+[9097.58 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[9097.75 sec] Mutation done | Total testcases = 577
+[9177.31 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[9177.4 sec] Mutation done | Total testcases = 577
+[9190.44 sec] Generated 3 testcases | Total testcases = 580
+[9248.99 sec] Testcases to mutate: Interesting:[] | Just generated: [[577, 0], [578, 0], [579, 0]]
+[9249.02 sec] Mutation done | Total testcases = 580
+[9261.06 sec] Generated 4 testcases | Total testcases = 584
+[9313.37 sec] Testcases to mutate: Interesting:[] | Just generated: [[580, 2], [581, 3], [582, 3], [583, 0]]
+[9314.44 sec] Mutation done | Total testcases = 592
+[9367.12 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[9367.16 sec] Mutation done | Total testcases = 592
+[9418.95 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[9419.01 sec] Mutation done | Total testcases = 592
+[9432.53 sec] Generated 4 testcases | Total testcases = 596
+[9485.4 sec] Testcases to mutate: Interesting:[] | Just generated: [[592, 1], [593, 3], [594, 0], [595, 0]]
+[9485.76 sec] Mutation done | Total testcases = 600
+[9552.11 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[9552.25 sec] Mutation done | Total testcases = 600
+[9578.52 sec] Generated 4 testcases | Total testcases = 604
+[9657.92 sec] Testcases to mutate: Interesting:[] | Just generated: [[600, 2], [601, 0], [602, 3], [603, 1]]
+[9658.7 sec] Mutation done | Total testcases = 610
+[9746.14 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[9746.5 sec] Mutation done | Total testcases = 610
+[9761.39 sec] Generated 2 testcases | Total testcases = 612
+[9844.43 sec] Testcases to mutate: Interesting:[] | Just generated: [[610, 1], [611, 2]]
+[9847.82 sec] Mutation done | Total testcases = 615
+[9853.17 sec] Generated 1 testcases | Total testcases = 616
+[9912.35 sec] Testcases to mutate: Interesting:[] | Just generated: [[615, 2]]
+[9912.46 sec] Mutation done | Total testcases = 618
+[9918.96 sec] Generated 2 testcases | Total testcases = 620
+[9964.79 sec] Testcases to mutate: Interesting:[] | Just generated: [[618, 0], [619, 3]]
+[9965.26 sec] Mutation done | Total testcases = 623
+[9968.74 sec] Generated 1 testcases | Total testcases = 624
+[10017.7 sec] Testcases to mutate: Interesting:[] | Just generated: [[623, 3]]
+[10018.48 sec] Mutation done | Total testcases = 627
+[10021.46 sec] Generated 1 testcases | Total testcases = 628
+[10076.82 sec] Testcases to mutate: Interesting:[] | Just generated: [[627, 4]]
+[10077.52 sec] Mutation done | Total testcases = 632
+[10126.95 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[10127.02 sec] Mutation done | Total testcases = 632
+[10140.05 sec] Generated 4 testcases | Total testcases = 636
+[10192.18 sec] Testcases to mutate: Interesting:[] | Just generated: [[632, 2], [633, 1], [634, 0], [635, 0]]
+[10192.69 sec] Mutation done | Total testcases = 639
+[10196.0 sec] Generated 1 testcases | Total testcases = 640
+[10250.3 sec] Testcases to mutate: Interesting:[] | Just generated: [[639, 0]]
+[10250.42 sec] Mutation done | Total testcases = 640
+[10268.33 sec] Generated 4 testcases | Total testcases = 644
+[10343.42 sec] Testcases to mutate: Interesting:[] | Just generated: [[640, 0], [641, 4], [642, 1], [643, 3]]
+[10345.71 sec] Mutation done | Total testcases = 652
+[10415.59 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[10415.63 sec] Mutation done | Total testcases = 652
+[10487.47 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[10487.97 sec] Mutation done | Total testcases = 652
+[10509.27 sec] Generated 4 testcases | Total testcases = 656
+[10590.47 sec] Testcases to mutate: Interesting:[] | Just generated: [[652, 0], [653, 0], [654, 0], [655, 0]]
+[10590.51 sec] Mutation done | Total testcases = 656
+[10612.94 sec] Generated 4 testcases | Total testcases = 660
+[10663.86 sec] Testcases to mutate: Interesting:[] | Just generated: [[656, 1], [657, 4], [658, 2], [659, 2]]
+[10664.72 sec] Mutation done | Total testcases = 669
+[10711.15 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[10711.23 sec] Mutation done | Total testcases = 669
+[10763.76 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[10763.83 sec] Mutation done | Total testcases = 669
+[10773.18 sec] Generated 3 testcases | Total testcases = 672
+[10824.07 sec] Testcases to mutate: Interesting:[] | Just generated: [[669, 0], [670, 0], [671, 0]]
+[10824.16 sec] Mutation done | Total testcases = 672
+[10837.6 sec] Generated 4 testcases | Total testcases = 676
+[10882.67 sec] Testcases to mutate: Interesting:[] | Just generated: [[672, 3], [673, 2], [674, 1], [675, 0]]
+[10884.02 sec] Mutation done | Total testcases = 682
+[10932.57 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[10932.94 sec] Mutation done | Total testcases = 682
+[10942.62 sec] Generated 2 testcases | Total testcases = 684
+[10991.64 sec] Testcases to mutate: Interesting:[] | Just generated: [[682, 0], [683, 2]]
+[10991.87 sec] Mutation done | Total testcases = 686
+[10998.78 sec] Generated 2 testcases | Total testcases = 688
+[11048.39 sec] Testcases to mutate: Interesting:[] | Just generated: [[686, 0], [687, 4]]
+[11048.73 sec] Mutation done | Total testcases = 692
+[11111.11 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[11111.4 sec] Mutation done | Total testcases = 692
+[11138.85 sec] Generated 4 testcases | Total testcases = 696
+[11198.41 sec] Testcases to mutate: Interesting:[] | Just generated: [[692, 1], [693, 0], [694, 1], [695, 4]]
+[11201.05 sec] Mutation done | Total testcases = 702
+[11279.29 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[11279.41 sec] Mutation done | Total testcases = 702
+[11298.02 sec] Generated 2 testcases | Total testcases = 704
+[11380.31 sec] Testcases to mutate: Interesting:[] | Just generated: [[702, 2], [703, 4]]
+[11383.26 sec] Mutation done | Total testcases = 710
+[11436.8 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[11436.86 sec] Mutation done | Total testcases = 710
+[11444.58 sec] Generated 2 testcases | Total testcases = 712
+[11497.33 sec] Testcases to mutate: Interesting:[] | Just generated: [[710, 4], [711, 4]]
+[11497.91 sec] Mutation done | Total testcases = 720
+[11552.8 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[11552.82 sec] Mutation done | Total testcases = 720
+[11609.24 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[11609.35 sec] Mutation done | Total testcases = 720
+[11625.09 sec] Generated 4 testcases | Total testcases = 724
+[11685.71 sec] Testcases to mutate: Interesting:[] | Just generated: [[720, 2], [721, 1], [722, 4], [723, 4]]
+[11690.5 sec] Mutation done | Total testcases = 735
+[11767.82 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[11768.23 sec] Mutation done | Total testcases = 735
+[11844.94 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[11845.33 sec] Mutation done | Total testcases = 735
+[11853.16 sec] Generated 1 testcases | Total testcases = 736
+[11933.8 sec] Testcases to mutate: Interesting:[] | Just generated: [[735, 4]]
+[11935.61 sec] Mutation done | Total testcases = 740
+[11995.96 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[11996.03 sec] Mutation done | Total testcases = 740
+[12017.26 sec] Generated 4 testcases | Total testcases = 744
+[12079.79 sec] Testcases to mutate: Interesting:[] | Just generated: [[740, 2], [741, 0], [742, 4], [743, 1]]
+[12082.25 sec] Mutation done | Total testcases = 751
+[12144.52 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[12144.63 sec] Mutation done | Total testcases = 751
+[12150.37 sec] Generated 1 testcases | Total testcases = 752
+[12200.22 sec] Testcases to mutate: Interesting:[] | Just generated: [[751, 3]]
+[12200.88 sec] Mutation done | Total testcases = 755
+[12205.14 sec] Generated 1 testcases | Total testcases = 756
+[12279.68 sec] Testcases to mutate: Interesting:[] | Just generated: [[755, 0]]
+[12279.86 sec] Mutation done | Total testcases = 756
+[12300.43 sec] Generated 4 testcases | Total testcases = 760
+[12359.64 sec] Testcases to mutate: Interesting:[] | Just generated: [[756, 1], [757, 4], [758, 3], [759, 4]]
+[12364.79 sec] Mutation done | Total testcases = 772
+[12428.3 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[12428.4 sec] Mutation done | Total testcases = 772
+[12497.97 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[12498.13 sec] Mutation done | Total testcases = 772
+[12575.67 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[12575.72 sec] Mutation done | Total testcases = 772
+[12598.19 sec] Generated 4 testcases | Total testcases = 776
+[12674.95 sec] Testcases to mutate: Interesting:[] | Just generated: [[772, 4], [773, 2], [774, 4], [775, 4]]
+[12675.79 sec] Mutation done | Total testcases = 790
+[12725.64 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[12725.68 sec] Mutation done | Total testcases = 790
+[12777.05 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[12777.09 sec] Mutation done | Total testcases = 790
+[12825.67 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[12825.71 sec] Mutation done | Total testcases = 790
+[12832.82 sec] Generated 2 testcases | Total testcases = 792
+[12880.77 sec] Testcases to mutate: Interesting:[] | Just generated: [[790, 0], [791, 4]]
+[12881.0 sec] Mutation done | Total testcases = 796
+[12929.66 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[12929.7 sec] Mutation done | Total testcases = 796
+[12942.2 sec] Generated 4 testcases | Total testcases = 800
+[12994.19 sec] Testcases to mutate: Interesting:[] | Just generated: [[796, 4], [797, 2], [798, 3], [799, 0]]
+[12995.46 sec] Mutation done | Total testcases = 809
+[13045.17 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[13045.18 sec] Mutation done | Total testcases = 809
+[13097.41 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[13097.45 sec] Mutation done | Total testcases = 809
+[13106.99 sec] Generated 3 testcases | Total testcases = 812
+[13156.11 sec] Testcases to mutate: Interesting:[] | Just generated: [[809, 0], [810, 4], [811, 4]]
+[13156.74 sec] Mutation done | Total testcases = 820
+[13206.68 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[13206.72 sec] Mutation done | Total testcases = 820
+[13261.37 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[13261.77 sec] Mutation done | Total testcases = 820
+[13274.49 sec] Generated 4 testcases | Total testcases = 824
+[13326.04 sec] Testcases to mutate: Interesting:[] | Just generated: [[820, 3], [821, 3], [822, 1], [823, 1]]
+[13326.52 sec] Mutation done | Total testcases = 832
+[13377.08 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[13377.09 sec] Mutation done | Total testcases = 832
+[13429.27 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[13429.32 sec] Mutation done | Total testcases = 832
+[13443.1 sec] Generated 4 testcases | Total testcases = 836
+[13493.97 sec] Testcases to mutate: Interesting:[] | Just generated: [[832, 0], [833, 2], [834, 3], [835, 2]]
+[13495.03 sec] Mutation done | Total testcases = 843
+[13546.03 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[13546.05 sec] Mutation done | Total testcases = 843
+[13548.99 sec] Generated 1 testcases | Total testcases = 844
+[13599.4 sec] Testcases to mutate: Interesting:[] | Just generated: [[843, 4]]
+[13600.07 sec] Mutation done | Total testcases = 848
+[13649.81 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[13649.88 sec] Mutation done | Total testcases = 848
+[13664.02 sec] Generated 4 testcases | Total testcases = 852
+[13713.41 sec] Testcases to mutate: Interesting:[] | Just generated: [[848, 0], [849, 2], [850, 1], [851, 2]]
+[13713.91 sec] Mutation done | Total testcases = 857
+[13764.26 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[13764.32 sec] Mutation done | Total testcases = 857
+[13774.6 sec] Generated 3 testcases | Total testcases = 860
+[13824.89 sec] Testcases to mutate: Interesting:[] | Just generated: [[857, 3], [858, 1], [859, 3]]
+[13825.49 sec] Mutation done | Total testcases = 867
+[13874.7 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[13874.71 sec] Mutation done | Total testcases = 867
+[13878.62 sec] Generated 1 testcases | Total testcases = 868
+[13926.73 sec] Testcases to mutate: Interesting:[] | Just generated: [[867, 4]]
+[13927.41 sec] Mutation done | Total testcases = 872
+[13975.97 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[13976.01 sec] Mutation done | Total testcases = 872
+[13989.55 sec] Generated 4 testcases | Total testcases = 876
+[14054.31 sec] Testcases to mutate: Interesting:[] | Just generated: [[872, 3], [873, 3], [874, 0], [875, 3]]
+[14057.48 sec] Mutation done | Total testcases = 885
+[14129.52 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[14129.54 sec] Mutation done | Total testcases = 885
+[14212.86 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[14213.49 sec] Mutation done | Total testcases = 885
+[14234.89 sec] Generated 3 testcases | Total testcases = 888
+[14323.28 sec] Testcases to mutate: Interesting:[] | Just generated: [[885, 3], [886, 2], [887, 4]]
+[14326.91 sec] Mutation done | Total testcases = 897
+[14380.6 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[14380.61 sec] Mutation done | Total testcases = 897
+[14432.02 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[14432.06 sec] Mutation done | Total testcases = 897
+[14441.64 sec] Generated 3 testcases | Total testcases = 900
+[14492.55 sec] Testcases to mutate: Interesting:[] | Just generated: [[897, 0], [898, 2], [899, 4]]
+[14492.88 sec] Mutation done | Total testcases = 906
+[14540.27 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[14540.29 sec] Mutation done | Total testcases = 906
+[14547.62 sec] Generated 2 testcases | Total testcases = 908
+[14598.31 sec] Testcases to mutate: Interesting:[] | Just generated: [[906, 4], [907, 0]]
+[14599.12 sec] Mutation done | Total testcases = 912
+[14650.17 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[14650.25 sec] Mutation done | Total testcases = 912
+[14664.1 sec] Generated 4 testcases | Total testcases = 916
+[14713.33 sec] Testcases to mutate: Interesting:[] | Just generated: [[912, 3], [913, 1], [914, 4], [915, 1]]
+[14714.06 sec] Mutation done | Total testcases = 925
+[14768.99 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[14769.16 sec] Mutation done | Total testcases = 925
+[14847.94 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[14848.28 sec] Mutation done | Total testcases = 925
+[14865.18 sec] Generated 3 testcases | Total testcases = 928
+[14938.48 sec] Testcases to mutate: Interesting:[] | Just generated: [[925, 0], [926, 1], [927, 4]]
+[14940.36 sec] Mutation done | Total testcases = 933
+[15014.08 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[15014.55 sec] Mutation done | Total testcases = 933
+[15032.48 sec] Generated 3 testcases | Total testcases = 936
+[15086.04 sec] Testcases to mutate: Interesting:[] | Just generated: [[933, 1], [934, 0], [935, 3]]
+[15086.6 sec] Mutation done | Total testcases = 940
+[15137.75 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[15137.79 sec] Mutation done | Total testcases = 940
+[15150.77 sec] Generated 4 testcases | Total testcases = 944
+[15204.55 sec] Testcases to mutate: Interesting:[] | Just generated: [[940, 1], [941, 4], [942, 3], [943, 1]]
+[15205.11 sec] Mutation done | Total testcases = 953
+[15259.17 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[15259.19 sec] Mutation done | Total testcases = 953
+[15307.48 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[15307.5 sec] Mutation done | Total testcases = 953
+[15318.31 sec] Generated 3 testcases | Total testcases = 956
+[15364.9 sec] Testcases to mutate: Interesting:[] | Just generated: [[953, 1], [954, 1], [955, 1]]
+[15365.08 sec] Mutation done | Total testcases = 959
+[15368.33 sec] Generated 1 testcases | Total testcases = 960
+[15421.23 sec] Testcases to mutate: Interesting:[] | Just generated: [[959, 1]]
+[15421.89 sec] Mutation done | Total testcases = 961
+[15431.43 sec] Generated 3 testcases | Total testcases = 964
+[15482.88 sec] Testcases to mutate: Interesting:[] | Just generated: [[961, 4], [962, 0], [963, 3]]
+[15485.85 sec] Mutation done | Total testcases = 971
+[15543.32 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[15543.78 sec] Mutation done | Total testcases = 971
+[15551.33 sec] Generated 1 testcases | Total testcases = 972
+[15631.67 sec] Testcases to mutate: Interesting:[] | Just generated: [[971, 2]]
+[15632.37 sec] Mutation done | Total testcases = 974
+[15643.96 sec] Generated 2 testcases | Total testcases = 976
+[15713.34 sec] Testcases to mutate: Interesting:[] | Just generated: [[974, 4], [975, 2]]
+[15715.92 sec] Mutation done | Total testcases = 982
+[15776.16 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[15776.3 sec] Mutation done | Total testcases = 982
+[15787.09 sec] Generated 2 testcases | Total testcases = 984
+[15858.02 sec] Testcases to mutate: Interesting:[] | Just generated: [[982, 3], [983, 2]]
+[15860.48 sec] Mutation done | Total testcases = 989
+[15938.71 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[15939.21 sec] Mutation done | Total testcases = 989
+[15960.07 sec] Generated 3 testcases | Total testcases = 992
+[16047.66 sec] Testcases to mutate: Interesting:[] | Just generated: [[989, 0], [990, 0], [991, 1]]
+[16048.05 sec] Mutation done | Total testcases = 993
+[16068.75 sec] Generated 3 testcases | Total testcases = 996
+[16144.61 sec] Testcases to mutate: Interesting:[] | Just generated: [[993, 0], [994, 3], [995, 0]]
+[16146.47 sec] Mutation done | Total testcases = 999
+[16153.1 sec] Generated 1 testcases | Total testcases = 1000
+[16235.68 sec] Testcases to mutate: Interesting:[] | Just generated: [[999, 2]]
+[16236.63 sec] Mutation done | Total testcases = 1002
+[16251.22 sec] Generated 2 testcases | Total testcases = 1004
+[16326.21 sec] Testcases to mutate: Interesting:[] | Just generated: [[1002, 2], [1003, 4]]
+[16329.47 sec] Mutation done | Total testcases = 1010
+[16409.29 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[16409.46 sec] Mutation done | Total testcases = 1010
+[16418.66 sec] Generated 2 testcases | Total testcases = 1012
+[16479.58 sec] Testcases to mutate: Interesting:[] | Just generated: [[1010, 2], [1011, 0]]
+[16480.22 sec] Mutation done | Total testcases = 1014
+[16489.61 sec] Generated 2 testcases | Total testcases = 1016
+[16551.12 sec] Testcases to mutate: Interesting:[] | Just generated: [[1014, 0], [1015, 3]]
+[16552.71 sec] Mutation done | Total testcases = 1019
+[16557.41 sec] Generated 1 testcases | Total testcases = 1020
+[16620.75 sec] Testcases to mutate: Interesting:[] | Just generated: [[1019, 2]]
+[16621.57 sec] Mutation done | Total testcases = 1022
+[16632.18 sec] Generated 2 testcases | Total testcases = 1024
+[16696.3 sec] Testcases to mutate: Interesting:[] | Just generated: [[1022, 1], [1023, 3]]
+[16698.3 sec] Mutation done | Total testcases = 1028
+[16754.84 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[16754.85 sec] Mutation done | Total testcases = 1028
+[16768.58 sec] Generated 4 testcases | Total testcases = 1032
+[16822.26 sec] Testcases to mutate: Interesting:[] | Just generated: [[1028, 1], [1029, 4], [1030, 4], [1031, 1]]
+[16822.94 sec] Mutation done | Total testcases = 1042
+[16877.78 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[16877.8 sec] Mutation done | Total testcases = 1042
+[16929.03 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[16929.04 sec] Mutation done | Total testcases = 1042
+[16936.58 sec] Generated 2 testcases | Total testcases = 1044
+[16986.09 sec] Testcases to mutate: Interesting:[] | Just generated: [[1042, 4], [1043, 4]]
+[16986.55 sec] Mutation done | Total testcases = 1052
+[17036.99 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[17037.14 sec] Mutation done | Total testcases = 1052
+[17115.01 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[17115.1 sec] Mutation done | Total testcases = 1052
+[17140.13 sec] Generated 4 testcases | Total testcases = 1056
+[17218.37 sec] Testcases to mutate: Interesting:[] | Just generated: [[1052, 4], [1053, 3], [1054, 3], [1055, 4]]
+[17226.35 sec] Mutation done | Total testcases = 1070
+[17297.34 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[17297.92 sec] Mutation done | Total testcases = 1070
+[17360.74 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[17360.76 sec] Mutation done | Total testcases = 1070
+[17411.92 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[17412.0 sec] Mutation done | Total testcases = 1070
+[17420.06 sec] Generated 2 testcases | Total testcases = 1072
+[17473.73 sec] Testcases to mutate: Interesting:[] | Just generated: [[1070, 2], [1071, 4]]
+[17474.4 sec] Mutation done | Total testcases = 1078
+[17528.01 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[17528.09 sec] Mutation done | Total testcases = 1078
+[17535.53 sec] Generated 2 testcases | Total testcases = 1080
+[17584.96 sec] Testcases to mutate: Interesting:[] | Just generated: [[1078, 0], [1079, 3]]
+[17585.38 sec] Mutation done | Total testcases = 1083
+[17588.78 sec] Generated 1 testcases | Total testcases = 1084
+[17643.79 sec] Testcases to mutate: Interesting:[] | Just generated: [[1083, 0]]
+[17643.8 sec] Mutation done | Total testcases = 1084
+[17657.08 sec] Generated 4 testcases | Total testcases = 1088
+[17706.11 sec] Testcases to mutate: Interesting:[] | Just generated: [[1084, 3], [1085, 1], [1086, 2], [1087, 0]]
+[17707.12 sec] Mutation done | Total testcases = 1094
+[17759.71 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[17759.73 sec] Mutation done | Total testcases = 1094
+[17767.37 sec] Generated 2 testcases | Total testcases = 1096
+[17820.36 sec] Testcases to mutate: Interesting:[] | Just generated: [[1094, 1], [1095, 3]]
+[17820.92 sec] Mutation done | Total testcases = 1100
+[17872.24 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[17872.27 sec] Mutation done | Total testcases = 1100
+[17887.24 sec] Generated 4 testcases | Total testcases = 1104
+[17936.98 sec] Testcases to mutate: Interesting:[] | Just generated: [[1100, 4], [1101, 2], [1102, 3], [1103, 4]]
+[17938.56 sec] Mutation done | Total testcases = 1117
+[17985.71 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[17985.98 sec] Mutation done | Total testcases = 1117
+[18033.97 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[18033.98 sec] Mutation done | Total testcases = 1117
+[18084.61 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[18084.72 sec] Mutation done | Total testcases = 1117
+[18094.03 sec] Generated 3 testcases | Total testcases = 1120
+[18144.61 sec] Testcases to mutate: Interesting:[] | Just generated: [[1117, 1], [1118, 1], [1119, 2]]
+[18144.88 sec] Mutation done | Total testcases = 1124
+[18197.05 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[18197.09 sec] Mutation done | Total testcases = 1124
+[18210.78 sec] Generated 4 testcases | Total testcases = 1128
+[18262.18 sec] Testcases to mutate: Interesting:[] | Just generated: [[1124, 0], [1125, 1], [1126, 2], [1127, 2]]
+[18262.77 sec] Mutation done | Total testcases = 1133
+[18312.4 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[18312.44 sec] Mutation done | Total testcases = 1133
+[18324.19 sec] Generated 3 testcases | Total testcases = 1136
+[18376.94 sec] Testcases to mutate: Interesting:[] | Just generated: [[1133, 3], [1134, 0], [1135, 2]]
+[18377.16 sec] Mutation done | Total testcases = 1141
+[18430.88 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[18430.99 sec] Mutation done | Total testcases = 1141
+[18443.03 sec] Generated 3 testcases | Total testcases = 1144
+[18492.29 sec] Testcases to mutate: Interesting:[] | Just generated: [[1141, 3], [1142, 3], [1143, 4]]
+[18493.59 sec] Mutation done | Total testcases = 1154
+[18546.04 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[18546.09 sec] Mutation done | Total testcases = 1154
+[18602.59 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[18602.69 sec] Mutation done | Total testcases = 1154
+[18608.26 sec] Generated 2 testcases | Total testcases = 1156
+[18658.9 sec] Testcases to mutate: Interesting:[] | Just generated: [[1154, 1], [1155, 3]]
+[18659.06 sec] Mutation done | Total testcases = 1160
+[18715.15 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[18715.22 sec] Mutation done | Total testcases = 1160
+[18729.19 sec] Generated 4 testcases | Total testcases = 1164
+[18781.56 sec] Testcases to mutate: Interesting:[] | Just generated: [[1160, 2], [1161, 1], [1162, 2], [1163, 0]]
+[18782.21 sec] Mutation done | Total testcases = 1169
+[18832.25 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[18832.3 sec] Mutation done | Total testcases = 1169
+[18842.29 sec] Generated 3 testcases | Total testcases = 1172
+[18898.83 sec] Testcases to mutate: Interesting:[] | Just generated: [[1169, 3], [1170, 4], [1171, 0]]
+[18899.47 sec] Mutation done | Total testcases = 1179
+[18949.88 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[18949.92 sec] Mutation done | Total testcases = 1179
+[18953.71 sec] Generated 1 testcases | Total testcases = 1180
+[19009.36 sec] Testcases to mutate: Interesting:[] | Just generated: [[1179, 1]]
+[19009.57 sec] Mutation done | Total testcases = 1181
+[19019.14 sec] Generated 3 testcases | Total testcases = 1184
+[19070.31 sec] Testcases to mutate: Interesting:[] | Just generated: [[1181, 3], [1182, 0], [1183, 0]]
+[19070.52 sec] Mutation done | Total testcases = 1187
+[19073.77 sec] Generated 1 testcases | Total testcases = 1188
+[19123.9 sec] Testcases to mutate: Interesting:[] | Just generated: [[1187, 3]]
+[19124.26 sec] Mutation done | Total testcases = 1191
+[19128.18 sec] Generated 1 testcases | Total testcases = 1192
+[19178.46 sec] Testcases to mutate: Interesting:[] | Just generated: [[1191, 4]]
+[19179.12 sec] Mutation done | Total testcases = 1196
+[19229.79 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[19229.84 sec] Mutation done | Total testcases = 1196
+[19245.23 sec] Generated 4 testcases | Total testcases = 1200
+[19293.56 sec] Testcases to mutate: Interesting:[] | Just generated: [[1196, 2], [1197, 3], [1198, 1], [1199, 2]]
+[19295.11 sec] Mutation done | Total testcases = 1208
+[19354.25 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[19354.28 sec] Mutation done | Total testcases = 1208
+[19403.75 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[19403.85 sec] Mutation done | Total testcases = 1208
+[19418.96 sec] Generated 4 testcases | Total testcases = 1212
+[19467.28 sec] Testcases to mutate: Interesting:[] | Just generated: [[1208, 2], [1209, 2], [1210, 4], [1211, 4]]
+[19469.45 sec] Mutation done | Total testcases = 1224
+[19523.55 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[19523.63 sec] Mutation done | Total testcases = 1224
+[19578.24 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[19578.29 sec] Mutation done | Total testcases = 1224
+[19639.61 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[19639.88 sec] Mutation done | Total testcases = 1224
+[19665.98 sec] Generated 4 testcases | Total testcases = 1228
+[19738.76 sec] Testcases to mutate: Interesting:[] | Just generated: [[1224, 3], [1225, 0], [1226, 2], [1227, 2]]
+[19744.27 sec] Mutation done | Total testcases = 1235
+[19834.7 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[19834.8 sec] Mutation done | Total testcases = 1235
+[19842.56 sec] Generated 1 testcases | Total testcases = 1236
+[19914.85 sec] Testcases to mutate: Interesting:[] | Just generated: [[1235, 2]]
+[19915.59 sec] Mutation done | Total testcases = 1238
+[19924.03 sec] Generated 2 testcases | Total testcases = 1240
+[20011.69 sec] Testcases to mutate: Interesting:[] | Just generated: [[1238, 4], [1239, 3]]
+[20012.79 sec] Mutation done | Total testcases = 1247
+[20095.0 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[20095.42 sec] Mutation done | Total testcases = 1247
+[20102.17 sec] Generated 1 testcases | Total testcases = 1248
+[20189.0 sec] Testcases to mutate: Interesting:[] | Just generated: [[1247, 1]]
+[20189.53 sec] Mutation done | Total testcases = 1249
+[20206.47 sec] Generated 3 testcases | Total testcases = 1252
+[20276.62 sec] Testcases to mutate: Interesting:[] | Just generated: [[1249, 2], [1250, 3], [1251, 3]]
+[20278.5 sec] Mutation done | Total testcases = 1260
+[20338.56 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[20338.59 sec] Mutation done | Total testcases = 1260
+[20391.21 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[20391.25 sec] Mutation done | Total testcases = 1260
+[20405.04 sec] Generated 4 testcases | Total testcases = 1264
+[20453.14 sec] Testcases to mutate: Interesting:[] | Just generated: [[1260, 2], [1261, 4], [1262, 0], [1263, 3]]
+[20453.52 sec] Mutation done | Total testcases = 1273
+[20508.33 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[20508.39 sec] Mutation done | Total testcases = 1273
+[20563.11 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[20563.15 sec] Mutation done | Total testcases = 1273
+[20571.96 sec] Generated 3 testcases | Total testcases = 1276
+[20619.87 sec] Testcases to mutate: Interesting:[] | Just generated: [[1273, 1], [1274, 4], [1275, 0]]
+[20620.46 sec] Mutation done | Total testcases = 1281
+[20671.58 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[20671.64 sec] Mutation done | Total testcases = 1281
+[20681.7 sec] Generated 3 testcases | Total testcases = 1284
+[20731.94 sec] Testcases to mutate: Interesting:[] | Just generated: [[1281, 2], [1282, 1], [1283, 0]]
+[20732.33 sec] Mutation done | Total testcases = 1287
+[20737.16 sec] Generated 1 testcases | Total testcases = 1288
+[20784.81 sec] Testcases to mutate: Interesting:[] | Just generated: [[1287, 4]]
+[20785.3 sec] Mutation done | Total testcases = 1292
+[20835.22 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[20835.24 sec] Mutation done | Total testcases = 1292
+[20849.65 sec] Generated 4 testcases | Total testcases = 1296
+[20902.09 sec] Testcases to mutate: Interesting:[] | Just generated: [[1292, 1], [1293, 0], [1294, 3], [1295, 1]]
+[20902.5 sec] Mutation done | Total testcases = 1301
+[20957.31 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[20957.4 sec] Mutation done | Total testcases = 1301
+[20967.94 sec] Generated 3 testcases | Total testcases = 1304
+[21021.37 sec] Testcases to mutate: Interesting:[] | Just generated: [[1301, 4], [1302, 1], [1303, 3]]
+[21023.72 sec] Mutation done | Total testcases = 1312
+[21076.66 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[21076.68 sec] Mutation done | Total testcases = 1312
+[21129.19 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[21129.29 sec] Mutation done | Total testcases = 1312
+[21140.61 sec] Generated 4 testcases | Total testcases = 1316
+[21193.24 sec] Testcases to mutate: Interesting:[] | Just generated: [[1312, 2], [1313, 2], [1314, 4], [1315, 3]]
+[21194.7 sec] Mutation done | Total testcases = 1327
+[21243.48 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[21243.51 sec] Mutation done | Total testcases = 1327
+[21295.65 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[21295.69 sec] Mutation done | Total testcases = 1327
+[21299.0 sec] Generated 1 testcases | Total testcases = 1328
+[21352.91 sec] Testcases to mutate: Interesting:[] | Just generated: [[1327, 3]]
+[21353.12 sec] Mutation done | Total testcases = 1331
+[21357.8 sec] Generated 1 testcases | Total testcases = 1332
+[21406.4 sec] Testcases to mutate: Interesting:[] | Just generated: [[1331, 0]]
+[21406.42 sec] Mutation done | Total testcases = 1332
+[21419.65 sec] Generated 4 testcases | Total testcases = 1336
+[21468.63 sec] Testcases to mutate: Interesting:[] | Just generated: [[1332, 1], [1333, 3], [1334, 0], [1335, 1]]
+[21468.99 sec] Mutation done | Total testcases = 1341
+[21520.08 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[21520.14 sec] Mutation done | Total testcases = 1341
+[21529.62 sec] Generated 3 testcases | Total testcases = 1344
+[21600.92 sec] Testcases to mutate: Interesting:[] | Just generated: [[1341, 1], [1342, 3], [1343, 3]]
+[21603.62 sec] Mutation done | Total testcases = 1351
+[21672.23 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[21672.43 sec] Mutation done | Total testcases = 1351
+[21681.46 sec] Generated 1 testcases | Total testcases = 1352
+[21751.56 sec] Testcases to mutate: Interesting:[] | Just generated: [[1351, 4]]
+[21752.34 sec] Mutation done | Total testcases = 1356
+[21831.3 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[21831.38 sec] Mutation done | Total testcases = 1356
+[21852.63 sec] Generated 4 testcases | Total testcases = 1360
+[21922.17 sec] Testcases to mutate: Interesting:[] | Just generated: [[1356, 4], [1357, 3], [1358, 2], [1359, 1]]
+[21926.38 sec] Mutation done | Total testcases = 1370
+[21996.83 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[21996.97 sec] Mutation done | Total testcases = 1370
+[22076.34 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[22076.4 sec] Mutation done | Total testcases = 1370
+[22088.61 sec] Generated 2 testcases | Total testcases = 1372
+[22149.57 sec] Testcases to mutate: Interesting:[] | Just generated: [[1370, 4], [1371, 4]]
+[22153.45 sec] Mutation done | Total testcases = 1380
+[22214.5 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[22215.05 sec] Mutation done | Total testcases = 1380
+[22286.35 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[22286.43 sec] Mutation done | Total testcases = 1380
+[22304.73 sec] Generated 4 testcases | Total testcases = 1384
+[22357.42 sec] Testcases to mutate: Interesting:[] | Just generated: [[1380, 0], [1381, 0], [1382, 2], [1383, 4]]
+[22359.56 sec] Mutation done | Total testcases = 1390
+[22413.2 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[22413.32 sec] Mutation done | Total testcases = 1390
+[22430.26 sec] Generated 2 testcases | Total testcases = 1392
+[22491.83 sec] Testcases to mutate: Interesting:[] | Just generated: [[1390, 3], [1391, 3]]
+[22492.81 sec] Mutation done | Total testcases = 1398
+[22543.75 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[22543.87 sec] Mutation done | Total testcases = 1398
+[22551.75 sec] Generated 2 testcases | Total testcases = 1400
+[22621.34 sec] Testcases to mutate: Interesting:[] | Just generated: [[1398, 4], [1399, 0]]
+[22622.85 sec] Mutation done | Total testcases = 1404
+[22703.47 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[22703.5 sec] Mutation done | Total testcases = 1404
+[22729.32 sec] Generated 4 testcases | Total testcases = 1408
+[22805.71 sec] Testcases to mutate: Interesting:[] | Just generated: [[1404, 4], [1405, 2], [1406, 3], [1407, 4]]
+[22810.27 sec] Mutation done | Total testcases = 1421
+[22883.98 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[22884.05 sec] Mutation done | Total testcases = 1421
+[22964.36 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[22964.45 sec] Mutation done | Total testcases = 1421
+[23048.44 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[23048.93 sec] Mutation done | Total testcases = 1421
+[23070.11 sec] Generated 3 testcases | Total testcases = 1424
+[23143.65 sec] Testcases to mutate: Interesting:[] | Just generated: [[1421, 4], [1422, 0], [1423, 2]]
+[23146.29 sec] Mutation done | Total testcases = 1430
+[23216.14 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[23216.26 sec] Mutation done | Total testcases = 1430
+[23226.64 sec] Generated 2 testcases | Total testcases = 1432
+[23288.92 sec] Testcases to mutate: Interesting:[] | Just generated: [[1430, 3], [1431, 3]]
+[23290.19 sec] Mutation done | Total testcases = 1438
+[23344.52 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[23344.86 sec] Mutation done | Total testcases = 1438
+[23359.9 sec] Generated 2 testcases | Total testcases = 1440
+[23422.39 sec] Testcases to mutate: Interesting:[] | Just generated: [[1438, 0], [1439, 3]]
+[23422.61 sec] Mutation done | Total testcases = 1443
+[23426.18 sec] Generated 1 testcases | Total testcases = 1444
+[23479.09 sec] Testcases to mutate: Interesting:[] | Just generated: [[1443, 3]]
+[23479.5 sec] Mutation done | Total testcases = 1447
+[23481.99 sec] Generated 1 testcases | Total testcases = 1448
+[23532.8 sec] Testcases to mutate: Interesting:[] | Just generated: [[1447, 3]]
+[23533.42 sec] Mutation done | Total testcases = 1451
+[23536.8 sec] Generated 1 testcases | Total testcases = 1452
+[23590.48 sec] Testcases to mutate: Interesting:[] | Just generated: [[1451, 3]]
+[23590.9 sec] Mutation done | Total testcases = 1455
+[23595.31 sec] Generated 1 testcases | Total testcases = 1456
+[23646.27 sec] Testcases to mutate: Interesting:[] | Just generated: [[1455, 0]]
+[23646.32 sec] Mutation done | Total testcases = 1456
+[23660.01 sec] Generated 4 testcases | Total testcases = 1460
+[23713.91 sec] Testcases to mutate: Interesting:[] | Just generated: [[1456, 4], [1457, 4], [1458, 3], [1459, 3]]
+[23715.23 sec] Mutation done | Total testcases = 1474
+[23796.49 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[23796.61 sec] Mutation done | Total testcases = 1474
+[23865.02 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[23865.08 sec] Mutation done | Total testcases = 1474
+[23932.33 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[23932.37 sec] Mutation done | Total testcases = 1474
+[23942.39 sec] Generated 2 testcases | Total testcases = 1476
+[24019.88 sec] Testcases to mutate: Interesting:[] | Just generated: [[1474, 4], [1475, 3]]
+[24021.17 sec] Mutation done | Total testcases = 1483
+[24079.17 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[24079.18 sec] Mutation done | Total testcases = 1483
+[24083.33 sec] Generated 1 testcases | Total testcases = 1484
+[24136.52 sec] Testcases to mutate: Interesting:[] | Just generated: [[1483, 1]]
+[24136.84 sec] Mutation done | Total testcases = 1485
+[24145.6 sec] Generated 3 testcases | Total testcases = 1488
+[24197.71 sec] Testcases to mutate: Interesting:[] | Just generated: [[1485, 3], [1486, 1], [1487, 4]]
+[24198.73 sec] Mutation done | Total testcases = 1496
+[24250.75 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[24250.78 sec] Mutation done | Total testcases = 1496
+[24301.52 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[24301.56 sec] Mutation done | Total testcases = 1496
+[24313.89 sec] Generated 4 testcases | Total testcases = 1500
+[24363.57 sec] Testcases to mutate: Interesting:[] | Just generated: [[1496, 4], [1497, 4], [1498, 3], [1499, 3]]
+[24364.9 sec] Mutation done | Total testcases = 1514
+[24420.67 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[24420.69 sec] Mutation done | Total testcases = 1514
+[24481.37 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[24481.5 sec] Mutation done | Total testcases = 1514
+[24551.51 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[24552.09 sec] Mutation done | Total testcases = 1514
+[24567.24 sec] Generated 2 testcases | Total testcases = 1516
+[24637.62 sec] Testcases to mutate: Interesting:[] | Just generated: [[1514, 4], [1515, 4]]
+[24642.41 sec] Mutation done | Total testcases = 1524
+[24708.48 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[24708.95 sec] Mutation done | Total testcases = 1524
+[24780.83 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[24780.85 sec] Mutation done | Total testcases = 1524
+[24793.7 sec] Generated 4 testcases | Total testcases = 1528
+[24841.61 sec] Testcases to mutate: Interesting:[] | Just generated: [[1524, 0], [1525, 1], [1526, 2], [1527, 1]]
+[24841.99 sec] Mutation done | Total testcases = 1532
+[24889.63 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[24889.87 sec] Mutation done | Total testcases = 1532
+[24903.8 sec] Generated 4 testcases | Total testcases = 1536
+[24953.99 sec] Testcases to mutate: Interesting:[] | Just generated: [[1532, 3], [1533, 1], [1534, 0], [1535, 1]]
+[24954.41 sec] Mutation done | Total testcases = 1541
+[25007.89 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[25007.93 sec] Mutation done | Total testcases = 1541
+[25016.07 sec] Generated 3 testcases | Total testcases = 1544
+[25069.38 sec] Testcases to mutate: Interesting:[] | Just generated: [[1541, 3], [1542, 3], [1543, 2]]
+[25070.15 sec] Mutation done | Total testcases = 1552
+[25121.48 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[25121.51 sec] Mutation done | Total testcases = 1552
+[25173.32 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[25173.36 sec] Mutation done | Total testcases = 1552
+[25186.1 sec] Generated 4 testcases | Total testcases = 1556
+[25235.85 sec] Testcases to mutate: Interesting:[] | Just generated: [[1552, 2], [1553, 0], [1554, 1], [1555, 2]]
+[25236.21 sec] Mutation done | Total testcases = 1561
+[25283.63 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[25283.78 sec] Mutation done | Total testcases = 1561
+[25293.08 sec] Generated 3 testcases | Total testcases = 1564
+[25372.92 sec] Testcases to mutate: Interesting:[] | Just generated: [[1561, 0], [1562, 3], [1563, 1]]
+[25373.16 sec] Mutation done | Total testcases = 1568
+[25462.47 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[25462.54 sec] Mutation done | Total testcases = 1568
+[25485.06 sec] Generated 4 testcases | Total testcases = 1572
+[25567.36 sec] Testcases to mutate: Interesting:[] | Just generated: [[1568, 0], [1569, 0], [1570, 0], [1571, 2]]
+[25568.28 sec] Mutation done | Total testcases = 1574
+[25577.51 sec] Generated 2 testcases | Total testcases = 1576
+[25648.84 sec] Testcases to mutate: Interesting:[] | Just generated: [[1574, 0], [1575, 0]]
+[25648.95 sec] Mutation done | Total testcases = 1576
+[25666.25 sec] Generated 4 testcases | Total testcases = 1580
+[25739.73 sec] Testcases to mutate: Interesting:[] | Just generated: [[1576, 3], [1577, 1], [1578, 0], [1579, 1]]
+[25740.95 sec] Mutation done | Total testcases = 1585
+[25809.21 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[25809.26 sec] Mutation done | Total testcases = 1585
+[25821.82 sec] Generated 3 testcases | Total testcases = 1588
+[25891.44 sec] Testcases to mutate: Interesting:[] | Just generated: [[1585, 4], [1586, 4], [1587, 3]]
+[25895.94 sec] Mutation done | Total testcases = 1599
+[25973.61 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[25973.78 sec] Mutation done | Total testcases = 1599
+[26065.02 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[26065.59 sec] Mutation done | Total testcases = 1599
+[26073.76 sec] Generated 1 testcases | Total testcases = 1600
+[26133.21 sec] Testcases to mutate: Interesting:[] | Just generated: [[1599, 2]]
+[26133.32 sec] Mutation done | Total testcases = 1602
+[26138.65 sec] Generated 2 testcases | Total testcases = 1604
+[26189.85 sec] Testcases to mutate: Interesting:[] | Just generated: [[1602, 0], [1603, 4]]
+[26190.58 sec] Mutation done | Total testcases = 1608
+[26239.42 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[26239.55 sec] Mutation done | Total testcases = 1608
+[26254.46 sec] Generated 4 testcases | Total testcases = 1612
+[26308.29 sec] Testcases to mutate: Interesting:[] | Just generated: [[1608, 1], [1609, 0], [1610, 3], [1611, 4]]
+[26309.51 sec] Mutation done | Total testcases = 1620
+[26357.96 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[26358.06 sec] Mutation done | Total testcases = 1620
+[26408.56 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[26408.59 sec] Mutation done | Total testcases = 1620
+[26421.05 sec] Generated 4 testcases | Total testcases = 1624
+[26472.59 sec] Testcases to mutate: Interesting:[] | Just generated: [[1620, 4], [1621, 0], [1622, 1], [1623, 2]]
+[26473.45 sec] Mutation done | Total testcases = 1631
+[26524.76 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[26524.81 sec] Mutation done | Total testcases = 1631
+[26527.98 sec] Generated 1 testcases | Total testcases = 1632
+[26574.37 sec] Testcases to mutate: Interesting:[] | Just generated: [[1631, 4]]
+[26574.9 sec] Mutation done | Total testcases = 1636
+[26627.99 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[26628.01 sec] Mutation done | Total testcases = 1636
+[26642.58 sec] Generated 4 testcases | Total testcases = 1640
+[26693.56 sec] Testcases to mutate: Interesting:[] | Just generated: [[1636, 2], [1637, 3], [1638, 2], [1639, 2]]
+[26695.41 sec] Mutation done | Total testcases = 1649
+[26749.23 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[26749.28 sec] Mutation done | Total testcases = 1649
+[26796.54 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[26796.56 sec] Mutation done | Total testcases = 1649
+[26806.42 sec] Generated 3 testcases | Total testcases = 1652
+[26853.47 sec] Testcases to mutate: Interesting:[] | Just generated: [[1649, 2], [1650, 2], [1651, 1]]
+[26854.32 sec] Mutation done | Total testcases = 1657
+[26903.86 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[26903.87 sec] Mutation done | Total testcases = 1657
+[26913.16 sec] Generated 3 testcases | Total testcases = 1660
+[26964.98 sec] Testcases to mutate: Interesting:[] | Just generated: [[1657, 0], [1658, 0], [1659, 0]]
+[26965.01 sec] Mutation done | Total testcases = 1660
+[26977.5 sec] Generated 4 testcases | Total testcases = 1664
+[27028.08 sec] Testcases to mutate: Interesting:[] | Just generated: [[1660, 2], [1661, 1], [1662, 0], [1663, 4]]
+[27029.25 sec] Mutation done | Total testcases = 1671
+[27079.03 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[27079.05 sec] Mutation done | Total testcases = 1671
+[27083.43 sec] Generated 1 testcases | Total testcases = 1672
+[27135.55 sec] Testcases to mutate: Interesting:[] | Just generated: [[1671, 0]]
+[27135.56 sec] Mutation done | Total testcases = 1672
+[27147.72 sec] Generated 4 testcases | Total testcases = 1676
+[27194.08 sec] Testcases to mutate: Interesting:[] | Just generated: [[1672, 2], [1673, 1], [1674, 4], [1675, 3]]
+[27194.57 sec] Mutation done | Total testcases = 1686
+[27243.97 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[27243.99 sec] Mutation done | Total testcases = 1686
+[27296.45 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[27296.46 sec] Mutation done | Total testcases = 1686
+[27302.89 sec] Generated 2 testcases | Total testcases = 1688
+[27348.82 sec] Testcases to mutate: Interesting:[] | Just generated: [[1686, 1], [1687, 1]]
+[27348.98 sec] Mutation done | Total testcases = 1690
+[27354.09 sec] Generated 2 testcases | Total testcases = 1692
+[27404.18 sec] Testcases to mutate: Interesting:[] | Just generated: [[1690, 2], [1691, 1]]
+[27404.29 sec] Mutation done | Total testcases = 1695
+[27407.69 sec] Generated 1 testcases | Total testcases = 1696
+[27457.62 sec] Testcases to mutate: Interesting:[] | Just generated: [[1695, 3]]
+[27457.78 sec] Mutation done | Total testcases = 1699
+[27460.77 sec] Generated 1 testcases | Total testcases = 1700
+[27510.14 sec] Testcases to mutate: Interesting:[] | Just generated: [[1699, 2]]
+[27510.35 sec] Mutation done | Total testcases = 1702
+[27515.46 sec] Generated 2 testcases | Total testcases = 1704
+[27567.78 sec] Testcases to mutate: Interesting:[] | Just generated: [[1702, 3], [1703, 1]]
+[27567.97 sec] Mutation done | Total testcases = 1708
+[27624.21 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[27624.29 sec] Mutation done | Total testcases = 1708
+[27648.44 sec] Generated 4 testcases | Total testcases = 1712
+[27723.89 sec] Testcases to mutate: Interesting:[] | Just generated: [[1708, 4], [1709, 3], [1710, 3], [1711, 1]]
+[27726.05 sec] Mutation done | Total testcases = 1723
+[27798.14 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[27798.84 sec] Mutation done | Total testcases = 1723
+[27873.98 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[27874.33 sec] Mutation done | Total testcases = 1723
+[27878.93 sec] Generated 1 testcases | Total testcases = 1724
+[27948.96 sec] Testcases to mutate: Interesting:[] | Just generated: [[1723, 4]]
+[27949.39 sec] Mutation done | Total testcases = 1728
+[27997.25 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[27997.32 sec] Mutation done | Total testcases = 1728
+[28010.57 sec] Generated 4 testcases | Total testcases = 1732
+[28058.71 sec] Testcases to mutate: Interesting:[] | Just generated: [[1728, 2], [1729, 0], [1730, 3], [1731, 0]]
+[28059.13 sec] Mutation done | Total testcases = 1737
+[28109.76 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[28109.84 sec] Mutation done | Total testcases = 1737
+[28120.66 sec] Generated 3 testcases | Total testcases = 1740
+[28168.47 sec] Testcases to mutate: Interesting:[] | Just generated: [[1737, 0], [1738, 4], [1739, 4]]
+[28169.25 sec] Mutation done | Total testcases = 1748
+[28218.8 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[28218.99 sec] Mutation done | Total testcases = 1748
+[28268.67 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[28268.74 sec] Mutation done | Total testcases = 1748
+[28281.5 sec] Generated 4 testcases | Total testcases = 1752
+[28334.32 sec] Testcases to mutate: Interesting:[] | Just generated: [[1748, 2], [1749, 4], [1750, 3], [1751, 2]]
+[28334.93 sec] Mutation done | Total testcases = 1763
+[28412.7 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[28413.03 sec] Mutation done | Total testcases = 1763
+[28497.25 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[28497.96 sec] Mutation done | Total testcases = 1763
+[28506.03 sec] Generated 1 testcases | Total testcases = 1764
+[28581.67 sec] Testcases to mutate: Interesting:[] | Just generated: [[1763, 3]]
+[28581.9 sec] Mutation done | Total testcases = 1767
+[28586.35 sec] Generated 1 testcases | Total testcases = 1768
+[28670.19 sec] Testcases to mutate: Interesting:[] | Just generated: [[1767, 3]]
+[28670.39 sec] Mutation done | Total testcases = 1771
+[28679.25 sec] Generated 1 testcases | Total testcases = 1772
+[28734.06 sec] Testcases to mutate: Interesting:[] | Just generated: [[1771, 0]]
+[28734.16 sec] Mutation done | Total testcases = 1772
+[28745.56 sec] Generated 4 testcases | Total testcases = 1776
+[28791.5 sec] Testcases to mutate: Interesting:[] | Just generated: [[1772, 2], [1773, 0], [1774, 2], [1775, 1]]
+[28792.01 sec] Mutation done | Total testcases = 1781
+[28842.27 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[28842.3 sec] Mutation done | Total testcases = 1781
+[28852.06 sec] Generated 3 testcases | Total testcases = 1784
+[28904.31 sec] Testcases to mutate: Interesting:[] | Just generated: [[1781, 1], [1782, 3], [1783, 0]]
+[28904.44 sec] Mutation done | Total testcases = 1788
+[28959.57 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[28959.66 sec] Mutation done | Total testcases = 1788
+[28972.15 sec] Generated 4 testcases | Total testcases = 1792
+[29024.79 sec] Testcases to mutate: Interesting:[] | Just generated: [[1788, 0], [1789, 1], [1790, 3], [1791, 4]]
+[29025.49 sec] Mutation done | Total testcases = 1800
+[29078.04 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[29078.09 sec] Mutation done | Total testcases = 1800
+[29139.69 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[29139.72 sec] Mutation done | Total testcases = 1800
+[29163.59 sec] Generated 4 testcases | Total testcases = 1804
+[29239.22 sec] Testcases to mutate: Interesting:[] | Just generated: [[1800, 1], [1801, 1], [1802, 2], [1803, 1]]
+[29239.88 sec] Mutation done | Total testcases = 1809
+[29327.81 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[29328.11 sec] Mutation done | Total testcases = 1809
+[29346.48 sec] Generated 3 testcases | Total testcases = 1812
+[29429.23 sec] Testcases to mutate: Interesting:[] | Just generated: [[1809, 2], [1810, 1], [1811, 0]]
+[29429.49 sec] Mutation done | Total testcases = 1815
+[29433.41 sec] Generated 1 testcases | Total testcases = 1816
+[29482.12 sec] Testcases to mutate: Interesting:[] | Just generated: [[1815, 4]]
+[29482.48 sec] Mutation done | Total testcases = 1820
+[29533.13 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[29533.18 sec] Mutation done | Total testcases = 1820
+[29547.02 sec] Generated 4 testcases | Total testcases = 1824
+[29593.64 sec] Testcases to mutate: Interesting:[] | Just generated: [[1820, 2], [1821, 4], [1822, 4], [1823, 4]]
+[29595.03 sec] Mutation done | Total testcases = 1838
+[29649.09 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[29649.12 sec] Mutation done | Total testcases = 1838
+[29696.58 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[29696.62 sec] Mutation done | Total testcases = 1838
+[29747.25 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[29747.27 sec] Mutation done | Total testcases = 1838
+[29754.13 sec] Generated 2 testcases | Total testcases = 1840
+[29810.21 sec] Testcases to mutate: Interesting:[] | Just generated: [[1838, 2], [1839, 0]]
+[29810.3 sec] Mutation done | Total testcases = 1842
+[29815.06 sec] Generated 2 testcases | Total testcases = 1844
+[29866.24 sec] Testcases to mutate: Interesting:[] | Just generated: [[1842, 3], [1843, 3]]
+[29866.84 sec] Mutation done | Total testcases = 1850
+[29922.77 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[29922.79 sec] Mutation done | Total testcases = 1850
+[29930.35 sec] Generated 2 testcases | Total testcases = 1852
+[29994.21 sec] Testcases to mutate: Interesting:[] | Just generated: [[1850, 1], [1851, 1]]
+[29994.87 sec] Mutation done | Total testcases = 1854
+[30006.46 sec] Generated 2 testcases | Total testcases = 1856
+[30092.9 sec] Testcases to mutate: Interesting:[] | Just generated: [[1854, 4], [1855, 0]]
+[30095.31 sec] Mutation done | Total testcases = 1860
+[30180.4 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[30180.43 sec] Mutation done | Total testcases = 1860
+[30204.26 sec] Generated 4 testcases | Total testcases = 1864
+[30292.88 sec] Testcases to mutate: Interesting:[] | Just generated: [[1860, 1], [1861, 3], [1862, 1], [1863, 1]]
+[30294.76 sec] Mutation done | Total testcases = 1870
+[30353.27 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[30353.46 sec] Mutation done | Total testcases = 1870
+[30361.25 sec] Generated 2 testcases | Total testcases = 1872
+[30411.53 sec] Testcases to mutate: Interesting:[] | Just generated: [[1870, 4], [1871, 4]]
+[30412.8 sec] Mutation done | Total testcases = 1880
+[30465.47 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[30465.48 sec] Mutation done | Total testcases = 1880
+[30525.39 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[30525.41 sec] Mutation done | Total testcases = 1880
+[30538.7 sec] Generated 4 testcases | Total testcases = 1884
+[30588.08 sec] Testcases to mutate: Interesting:[] | Just generated: [[1880, 4], [1881, 1], [1882, 3], [1883, 1]]
+[30589.93 sec] Mutation done | Total testcases = 1893
+[30643.76 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[30643.84 sec] Mutation done | Total testcases = 1893
+[30697.88 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[30697.91 sec] Mutation done | Total testcases = 1893
+[30708.24 sec] Generated 3 testcases | Total testcases = 1896
+[30758.33 sec] Testcases to mutate: Interesting:[] | Just generated: [[1893, 2], [1894, 4], [1895, 1]]
+[30759.5 sec] Mutation done | Total testcases = 1903
+[30811.42 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[30811.45 sec] Mutation done | Total testcases = 1903
+[30816.43 sec] Generated 1 testcases | Total testcases = 1904
+[30872.03 sec] Testcases to mutate: Interesting:[] | Just generated: [[1903, 3]]
+[30873.01 sec] Mutation done | Total testcases = 1907
+[30877.51 sec] Generated 1 testcases | Total testcases = 1908
+[30932.04 sec] Testcases to mutate: Interesting:[] | Just generated: [[1907, 3]]
+[30932.46 sec] Mutation done | Total testcases = 1911
+[30935.44 sec] Generated 1 testcases | Total testcases = 1912
+[30989.28 sec] Testcases to mutate: Interesting:[] | Just generated: [[1911, 0]]
+[30989.36 sec] Mutation done | Total testcases = 1912
+[31005.8 sec] Generated 4 testcases | Total testcases = 1916
+[31061.51 sec] Testcases to mutate: Interesting:[] | Just generated: [[1912, 3], [1913, 0], [1914, 4], [1915, 0]]
+[31066.09 sec] Mutation done | Total testcases = 1923
+[31150.54 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[31150.64 sec] Mutation done | Total testcases = 1923
+[31158.61 sec] Generated 1 testcases | Total testcases = 1924
+[31234.86 sec] Testcases to mutate: Interesting:[] | Just generated: [[1923, 2]]
+[31235.18 sec] Mutation done | Total testcases = 1926
+[31254.59 sec] Generated 2 testcases | Total testcases = 1928
+[31343.8 sec] Testcases to mutate: Interesting:[] | Just generated: [[1926, 4], [1927, 0]]
+[31344.25 sec] Mutation done | Total testcases = 1932
+[31427.72 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[31428.29 sec] Mutation done | Total testcases = 1932
+[31457.78 sec] Generated 4 testcases | Total testcases = 1936
+[31538.77 sec] Testcases to mutate: Interesting:[] | Just generated: [[1932, 0], [1933, 3], [1934, 1], [1935, 0]]
+[31538.94 sec] Mutation done | Total testcases = 1940
+[31621.03 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[31621.25 sec] Mutation done | Total testcases = 1940
+[31645.98 sec] Generated 4 testcases | Total testcases = 1944
+[31740.45 sec] Testcases to mutate: Interesting:[] | Just generated: [[1940, 0], [1941, 2], [1942, 3], [1943, 3]]
+[31743.01 sec] Mutation done | Total testcases = 1952
+[31799.11 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[31799.15 sec] Mutation done | Total testcases = 1952
+[31860.59 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[31860.65 sec] Mutation done | Total testcases = 1952
+[31874.75 sec] Generated 4 testcases | Total testcases = 1956
+[31930.66 sec] Testcases to mutate: Interesting:[] | Just generated: [[1952, 1], [1953, 2], [1954, 4], [1955, 1]]
+[31931.72 sec] Mutation done | Total testcases = 1964
+[31985.57 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[31985.6 sec] Mutation done | Total testcases = 1964
+[32041.16 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[32041.27 sec] Mutation done | Total testcases = 1964
+[32053.53 sec] Generated 4 testcases | Total testcases = 1968
+[32105.92 sec] Testcases to mutate: Interesting:[] | Just generated: [[1964, 1], [1965, 2], [1966, 4], [1967, 0]]
+[32106.54 sec] Mutation done | Total testcases = 1975
+[32161.54 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[32161.63 sec] Mutation done | Total testcases = 1975
+[32165.2 sec] Generated 1 testcases | Total testcases = 1976
+[32220.46 sec] Testcases to mutate: Interesting:[] | Just generated: [[1975, 2]]
+[32221.01 sec] Mutation done | Total testcases = 1978
+[32227.32 sec] Generated 2 testcases | Total testcases = 1980
+[32279.69 sec] Testcases to mutate: Interesting:[] | Just generated: [[1978, 3], [1979, 4]]
+[32280.09 sec] Mutation done | Total testcases = 1987
+[32330.77 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[32330.8 sec] Mutation done | Total testcases = 1987
+[32334.11 sec] Generated 1 testcases | Total testcases = 1988
+[32392.77 sec] Testcases to mutate: Interesting:[] | Just generated: [[1987, 0]]
+[32392.81 sec] Mutation done | Total testcases = 1988
+[32407.34 sec] Generated 4 testcases | Total testcases = 1992
+[32464.66 sec] Testcases to mutate: Interesting:[] | Just generated: [[1988, 1], [1989, 0], [1990, 0], [1991, 1]]
+[32464.9 sec] Mutation done | Total testcases = 1994
+[32472.91 sec] Generated 2 testcases | Total testcases = 1996
+[32523.81 sec] Testcases to mutate: Interesting:[] | Just generated: [[1994, 4], [1995, 0]]
+[32524.16 sec] Mutation done | Total testcases = 2000
+[32576.89 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[32576.92 sec] Mutation done | Total testcases = 2000
+[32589.73 sec] Generated 4 testcases | Total testcases = 2004
+[32642.33 sec] Testcases to mutate: Interesting:[] | Just generated: [[2000, 2], [2001, 4], [2002, 0], [2003, 0]]
+[32642.88 sec] Mutation done | Total testcases = 2010
+[32698.55 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[32698.74 sec] Mutation done | Total testcases = 2010
+[32705.68 sec] Generated 2 testcases | Total testcases = 2012
+[32759.66 sec] Testcases to mutate: Interesting:[] | Just generated: [[2010, 4], [2011, 0]]
+[32760.11 sec] Mutation done | Total testcases = 2016
+[32811.19 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[32811.22 sec] Mutation done | Total testcases = 2016
+[32824.91 sec] Generated 4 testcases | Total testcases = 2020
+[32876.83 sec] Testcases to mutate: Interesting:[] | Just generated: [[2016, 3], [2017, 0], [2018, 4], [2019, 0]]
+[32877.6 sec] Mutation done | Total testcases = 2027
+[32934.68 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[32934.7 sec] Mutation done | Total testcases = 2027
+[32938.15 sec] Generated 1 testcases | Total testcases = 2028
+[32994.68 sec] Testcases to mutate: Interesting:[] | Just generated: [[2027, 2]]
+[32994.82 sec] Mutation done | Total testcases = 2030
+[33000.78 sec] Generated 2 testcases | Total testcases = 2032
+[33056.83 sec] Testcases to mutate: Interesting:[] | Just generated: [[2030, 4], [2031, 0]]
+[33057.34 sec] Mutation done | Total testcases = 2036
+[33106.26 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[33106.34 sec] Mutation done | Total testcases = 2036
+[33119.79 sec] Generated 4 testcases | Total testcases = 2040
+[33172.64 sec] Testcases to mutate: Interesting:[] | Just generated: [[2036, 0], [2037, 2], [2038, 4], [2039, 2]]
+[33173.03 sec] Mutation done | Total testcases = 2048
+[33227.69 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[33227.74 sec] Mutation done | Total testcases = 2048
+[33284.88 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[33284.91 sec] Mutation done | Total testcases = 2048
+[33299.38 sec] Generated 4 testcases | Total testcases = 2052
+[33354.25 sec] Testcases to mutate: Interesting:[] | Just generated: [[2048, 0], [2049, 3], [2050, 1], [2051, 2]]
+[33356.16 sec] Mutation done | Total testcases = 2058
+[33426.92 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[33426.94 sec] Mutation done | Total testcases = 2058
+[33443.66 sec] Generated 2 testcases | Total testcases = 2060
+[33510.08 sec] Testcases to mutate: Interesting:[] | Just generated: [[2058, 2], [2059, 2]]
+[33513.47 sec] Mutation done | Total testcases = 2064
+[33586.14 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[33586.19 sec] Mutation done | Total testcases = 2064
+[33608.51 sec] Generated 4 testcases | Total testcases = 2068
+[33688.44 sec] Testcases to mutate: Interesting:[] | Just generated: [[2064, 0], [2065, 1], [2066, 4], [2067, 0]]
+[33691.72 sec] Mutation done | Total testcases = 2073
+[33756.78 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[33756.82 sec] Mutation done | Total testcases = 2073
+[33767.58 sec] Generated 3 testcases | Total testcases = 2076
+[33821.68 sec] Testcases to mutate: Interesting:[] | Just generated: [[2073, 0], [2074, 3], [2075, 3]]
+[33822.45 sec] Mutation done | Total testcases = 2082
+[33876.48 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[33876.68 sec] Mutation done | Total testcases = 2082
+[33884.92 sec] Generated 2 testcases | Total testcases = 2084
+[33938.48 sec] Testcases to mutate: Interesting:[] | Just generated: [[2082, 1], [2083, 2]]
+[33939.01 sec] Mutation done | Total testcases = 2087
+[33942.8 sec] Generated 1 testcases | Total testcases = 2088
+[34003.06 sec] Testcases to mutate: Interesting:[] | Just generated: [[2087, 3]]
+[34003.81 sec] Mutation done | Total testcases = 2091
+[34008.16 sec] Generated 1 testcases | Total testcases = 2092
+[34077.39 sec] Testcases to mutate: Interesting:[] | Just generated: [[2091, 4]]
+[34079.14 sec] Mutation done | Total testcases = 2096
+[34142.91 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[34143.1 sec] Mutation done | Total testcases = 2096
+[34166.71 sec] Generated 4 testcases | Total testcases = 2100
+[34247.55 sec] Testcases to mutate: Interesting:[] | Just generated: [[2096, 3], [2097, 3], [2098, 1], [2099, 3]]
+[34252.83 sec] Mutation done | Total testcases = 2110
+[34334.87 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[34335.05 sec] Mutation done | Total testcases = 2110
+[34411.39 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[34411.53 sec] Mutation done | Total testcases = 2110
+[34422.97 sec] Generated 2 testcases | Total testcases = 2112
+[34484.96 sec] Testcases to mutate: Interesting:[] | Just generated: [[2110, 0], [2111, 3]]
+[34486.45 sec] Mutation done | Total testcases = 2115
+[34494.02 sec] Generated 1 testcases | Total testcases = 2116
+[34563.15 sec] Testcases to mutate: Interesting:[] | Just generated: [[2115, 1]]
+[34563.86 sec] Mutation done | Total testcases = 2117
+[34583.03 sec] Generated 3 testcases | Total testcases = 2120
+[34648.66 sec] Testcases to mutate: Interesting:[] | Just generated: [[2117, 4], [2118, 2], [2119, 1]]
+[34652.7 sec] Mutation done | Total testcases = 2127
+[34719.23 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[34719.33 sec] Mutation done | Total testcases = 2127
+[34724.44 sec] Generated 1 testcases | Total testcases = 2128
+[34807.46 sec] Testcases to mutate: Interesting:[] | Just generated: [[2127, 0]]
+[34807.53 sec] Mutation done | Total testcases = 2128
+[34822.07 sec] Generated 4 testcases | Total testcases = 2132
+[34881.35 sec] Testcases to mutate: Interesting:[] | Just generated: [[2128, 4], [2129, 1], [2130, 0], [2131, 2]]
+[34883.02 sec] Mutation done | Total testcases = 2139
+[34937.44 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[34937.47 sec] Mutation done | Total testcases = 2139
+[34941.83 sec] Generated 1 testcases | Total testcases = 2140
+[34998.05 sec] Testcases to mutate: Interesting:[] | Just generated: [[2139, 0]]
+[34998.07 sec] Mutation done | Total testcases = 2140
+[35012.24 sec] Generated 4 testcases | Total testcases = 2144
+[35067.03 sec] Testcases to mutate: Interesting:[] | Just generated: [[2140, 2], [2141, 0], [2142, 2], [2143, 4]]
+[35067.75 sec] Mutation done | Total testcases = 2152
+[35119.97 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[35120.05 sec] Mutation done | Total testcases = 2152
+[35175.94 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[35175.97 sec] Mutation done | Total testcases = 2152
+[35188.73 sec] Generated 4 testcases | Total testcases = 2156
+[35241.52 sec] Testcases to mutate: Interesting:[] | Just generated: [[2152, 0], [2153, 3], [2154, 4], [2155, 3]]
+[35242.08 sec] Mutation done | Total testcases = 2166
+[35294.54 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[35294.59 sec] Mutation done | Total testcases = 2166
+[35349.24 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[35349.26 sec] Mutation done | Total testcases = 2166
+[35355.53 sec] Generated 2 testcases | Total testcases = 2168
+[35410.59 sec] Testcases to mutate: Interesting:[] | Just generated: [[2166, 4], [2167, 0]]
+[35410.9 sec] Mutation done | Total testcases = 2172
+[35461.06 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[35461.13 sec] Mutation done | Total testcases = 2172
+[35484.84 sec] Generated 4 testcases | Total testcases = 2176
+[35566.82 sec] Testcases to mutate: Interesting:[] | Just generated: [[2172, 0], [2173, 0], [2174, 2], [2175, 4]]
+[35567.93 sec] Mutation done | Total testcases = 2182
+[35653.26 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[35653.4 sec] Mutation done | Total testcases = 2182
+[35667.53 sec] Generated 2 testcases | Total testcases = 2184
+[35733.31 sec] Testcases to mutate: Interesting:[] | Just generated: [[2182, 3], [2183, 4]]
+[35736.71 sec] Mutation done | Total testcases = 2191
+[35790.04 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[35790.12 sec] Mutation done | Total testcases = 2191
+[35794.94 sec] Generated 1 testcases | Total testcases = 2192
+[35843.49 sec] Testcases to mutate: Interesting:[] | Just generated: [[2191, 0]]
+[35843.58 sec] Mutation done | Total testcases = 2192
+[35857.43 sec] Generated 4 testcases | Total testcases = 2196
+[35917.47 sec] Testcases to mutate: Interesting:[] | Just generated: [[2192, 1], [2193, 2], [2194, 1], [2195, 1]]
+[35918.31 sec] Mutation done | Total testcases = 2201
+[35973.16 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[35973.18 sec] Mutation done | Total testcases = 2201
+[35984.14 sec] Generated 3 testcases | Total testcases = 2204
+[36038.42 sec] Testcases to mutate: Interesting:[] | Just generated: [[2201, 4], [2202, 1], [2203, 0]]
+[36039.25 sec] Mutation done | Total testcases = 2209
+[36094.91 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[36094.93 sec] Mutation done | Total testcases = 2209
+[36104.4 sec] Generated 3 testcases | Total testcases = 2212
+[36156.11 sec] Testcases to mutate: Interesting:[] | Just generated: [[2209, 0], [2210, 2], [2211, 0]]
+[36156.26 sec] Mutation done | Total testcases = 2214
+[36163.48 sec] Generated 2 testcases | Total testcases = 2216
+[36216.09 sec] Testcases to mutate: Interesting:[] | Just generated: [[2214, 2], [2215, 3]]
+[36216.46 sec] Mutation done | Total testcases = 2221
+[36267.28 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[36267.3 sec] Mutation done | Total testcases = 2221
+[36276.94 sec] Generated 3 testcases | Total testcases = 2224
+[36329.91 sec] Testcases to mutate: Interesting:[] | Just generated: [[2221, 3], [2222, 0], [2223, 3]]
+[36330.52 sec] Mutation done | Total testcases = 2230
+[36412.86 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[36412.97 sec] Mutation done | Total testcases = 2230
+[36420.49 sec] Generated 2 testcases | Total testcases = 2232
+[36503.37 sec] Testcases to mutate: Interesting:[] | Just generated: [[2230, 3], [2231, 4]]
+[36505.32 sec] Mutation done | Total testcases = 2239
+[36593.04 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[36593.24 sec] Mutation done | Total testcases = 2239
+[36596.88 sec] Generated 1 testcases | Total testcases = 2240
+[36651.76 sec] Testcases to mutate: Interesting:[] | Just generated: [[2239, 0]]
+[36651.78 sec] Mutation done | Total testcases = 2240
+[36665.62 sec] Generated 4 testcases | Total testcases = 2244
+[36717.48 sec] Testcases to mutate: Interesting:[] | Just generated: [[2240, 3], [2241, 0], [2242, 1], [2243, 3]]
+[36717.82 sec] Mutation done | Total testcases = 2251
+[36772.01 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[36772.02 sec] Mutation done | Total testcases = 2251
+[36775.04 sec] Generated 1 testcases | Total testcases = 2252
+[36831.3 sec] Testcases to mutate: Interesting:[] | Just generated: [[2251, 2]]
+[36831.53 sec] Mutation done | Total testcases = 2254
+[36839.97 sec] Generated 2 testcases | Total testcases = 2256
+[36896.38 sec] Testcases to mutate: Interesting:[] | Just generated: [[2254, 3], [2255, 4]]
+[36896.71 sec] Mutation done | Total testcases = 2263
+[36951.49 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[36951.56 sec] Mutation done | Total testcases = 2263
+[36955.24 sec] Generated 1 testcases | Total testcases = 2264
+[37009.82 sec] Testcases to mutate: Interesting:[] | Just generated: [[2263, 1]]
+[37010.0 sec] Mutation done | Total testcases = 2265
+[37019.46 sec] Generated 3 testcases | Total testcases = 2268
+[37075.02 sec] Testcases to mutate: Interesting:[] | Just generated: [[2265, 2], [2266, 0], [2267, 1]]
+[37075.5 sec] Mutation done | Total testcases = 2271
+[37078.45 sec] Generated 1 testcases | Total testcases = 2272
+[37128.61 sec] Testcases to mutate: Interesting:[] | Just generated: [[2271, 2]]
+[37129.02 sec] Mutation done | Total testcases = 2274
+[37136.76 sec] Generated 2 testcases | Total testcases = 2276
+[37191.59 sec] Testcases to mutate: Interesting:[] | Just generated: [[2274, 1], [2275, 4]]
+[37192.54 sec] Mutation done | Total testcases = 2281
+[37239.76 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[37239.77 sec] Mutation done | Total testcases = 2281
+[37249.89 sec] Generated 3 testcases | Total testcases = 2284
+[37301.33 sec] Testcases to mutate: Interesting:[] | Just generated: [[2281, 1], [2282, 4], [2283, 3]]
+[37301.63 sec] Mutation done | Total testcases = 2292
+[37357.8 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[37357.88 sec] Mutation done | Total testcases = 2292
+[37419.13 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[37419.27 sec] Mutation done | Total testcases = 2292
+[37438.48 sec] Generated 4 testcases | Total testcases = 2296
+[37506.74 sec] Testcases to mutate: Interesting:[] | Just generated: [[2292, 1], [2293, 3], [2294, 0], [2295, 0]]
+[37507.33 sec] Mutation done | Total testcases = 2300
+[37584.48 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[37584.74 sec] Mutation done | Total testcases = 2300
+[37608.29 sec] Generated 4 testcases | Total testcases = 2304
+[37683.54 sec] Testcases to mutate: Interesting:[] | Just generated: [[2300, 1], [2301, 4], [2302, 2], [2303, 4]]
+[37684.53 sec] Mutation done | Total testcases = 2315
+[37740.71 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[37740.87 sec] Mutation done | Total testcases = 2315
+[37795.27 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[37795.85 sec] Mutation done | Total testcases = 2315
+[37803.31 sec] Generated 1 testcases | Total testcases = 2316
+[37868.12 sec] Testcases to mutate: Interesting:[] | Just generated: [[2315, 1]]
+[37868.54 sec] Mutation done | Total testcases = 2317
+[37888.34 sec] Generated 3 testcases | Total testcases = 2320
+[37966.19 sec] Testcases to mutate: Interesting:[] | Just generated: [[2317, 1], [2318, 1], [2319, 0]]
+[37966.47 sec] Mutation done | Total testcases = 2322
+[37974.04 sec] Generated 2 testcases | Total testcases = 2324
+[38024.76 sec] Testcases to mutate: Interesting:[] | Just generated: [[2322, 3], [2323, 4]]
+[38025.06 sec] Mutation done | Total testcases = 2331
+[38078.18 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[38078.22 sec] Mutation done | Total testcases = 2331
+[38082.16 sec] Generated 1 testcases | Total testcases = 2332
+[38137.44 sec] Testcases to mutate: Interesting:[] | Just generated: [[2331, 2]]
+[38137.61 sec] Mutation done | Total testcases = 2334
+[38145.47 sec] Generated 2 testcases | Total testcases = 2336
+[38198.25 sec] Testcases to mutate: Interesting:[] | Just generated: [[2334, 3], [2335, 2]]
+[38198.8 sec] Mutation done | Total testcases = 2341
+[38249.77 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[38249.78 sec] Mutation done | Total testcases = 2341
+[38259.79 sec] Generated 3 testcases | Total testcases = 2344
+[38314.19 sec] Testcases to mutate: Interesting:[] | Just generated: [[2341, 2], [2342, 3], [2343, 2]]
+[38314.87 sec] Mutation done | Total testcases = 2351
+[38369.93 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[38369.95 sec] Mutation done | Total testcases = 2351
+[38373.64 sec] Generated 1 testcases | Total testcases = 2352
+[38427.74 sec] Testcases to mutate: Interesting:[] | Just generated: [[2351, 1]]
+[38427.83 sec] Mutation done | Total testcases = 2353
+[38437.79 sec] Generated 3 testcases | Total testcases = 2356
+[38488.61 sec] Testcases to mutate: Interesting:[] | Just generated: [[2353, 3], [2354, 3], [2355, 3]]
+[38489.19 sec] Mutation done | Total testcases = 2365
+[38543.7 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[38543.77 sec] Mutation done | Total testcases = 2365
+[38601.45 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[38601.46 sec] Mutation done | Total testcases = 2365
+[38611.83 sec] Generated 3 testcases | Total testcases = 2368
+[38658.72 sec] Testcases to mutate: Interesting:[] | Just generated: [[2365, 2], [2366, 0], [2367, 1]]
+[38659.17 sec] Mutation done | Total testcases = 2371
+[38662.89 sec] Generated 1 testcases | Total testcases = 2372
+[38717.46 sec] Testcases to mutate: Interesting:[] | Just generated: [[2371, 0]]
+[38717.48 sec] Mutation done | Total testcases = 2372
+[38731.44 sec] Generated 4 testcases | Total testcases = 2376
+[38782.99 sec] Testcases to mutate: Interesting:[] | Just generated: [[2372, 3], [2373, 1], [2374, 3], [2375, 0]]
+[38783.5 sec] Mutation done | Total testcases = 2383
+[38837.51 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[38837.55 sec] Mutation done | Total testcases = 2383
+[38841.7 sec] Generated 1 testcases | Total testcases = 2384
+[38891.89 sec] Testcases to mutate: Interesting:[] | Just generated: [[2383, 4]]
+[38892.32 sec] Mutation done | Total testcases = 2388
+[38944.1 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[38944.18 sec] Mutation done | Total testcases = 2388
+[38957.31 sec] Generated 4 testcases | Total testcases = 2392
+[39011.22 sec] Testcases to mutate: Interesting:[] | Just generated: [[2388, 1], [2389, 4], [2390, 2], [2391, 2]]
+[39012.26 sec] Mutation done | Total testcases = 2401
+[39060.74 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[39061.03 sec] Mutation done | Total testcases = 2401
+[39114.94 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[39114.96 sec] Mutation done | Total testcases = 2401
+[39125.22 sec] Generated 3 testcases | Total testcases = 2404
+[39174.57 sec] Testcases to mutate: Interesting:[] | Just generated: [[2401, 1], [2402, 4], [2403, 1]]
+[39175.16 sec] Mutation done | Total testcases = 2410
+[39231.06 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[39231.09 sec] Mutation done | Total testcases = 2410
+[39238.79 sec] Generated 2 testcases | Total testcases = 2412
+[39288.15 sec] Testcases to mutate: Interesting:[] | Just generated: [[2410, 4], [2411, 3]]
+[39288.76 sec] Mutation done | Total testcases = 2419
+[39338.66 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[39338.72 sec] Mutation done | Total testcases = 2419
+[39343.37 sec] Generated 1 testcases | Total testcases = 2420
+[39395.39 sec] Testcases to mutate: Interesting:[] | Just generated: [[2419, 0]]
+[39395.43 sec] Mutation done | Total testcases = 2420
+[39410.2 sec] Generated 4 testcases | Total testcases = 2424
+[39463.03 sec] Testcases to mutate: Interesting:[] | Just generated: [[2420, 2], [2421, 3], [2422, 4], [2423, 0]]
+[39463.84 sec] Mutation done | Total testcases = 2433
+[39517.93 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[39518.09 sec] Mutation done | Total testcases = 2433
+[39569.38 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[39569.54 sec] Mutation done | Total testcases = 2433
+[39578.35 sec] Generated 3 testcases | Total testcases = 2436
+[39630.13 sec] Testcases to mutate: Interesting:[] | Just generated: [[2433, 3], [2434, 0], [2435, 2]]
+[39631.38 sec] Mutation done | Total testcases = 2441
+[39681.9 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[39682.01 sec] Mutation done | Total testcases = 2441
+[39701.01 sec] Generated 3 testcases | Total testcases = 2444
+[39775.31 sec] Testcases to mutate: Interesting:[] | Just generated: [[2441, 2], [2442, 1], [2443, 3]]
+[39777.1 sec] Mutation done | Total testcases = 2450
+[39848.65 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[39848.66 sec] Mutation done | Total testcases = 2450
+[39859.96 sec] Generated 2 testcases | Total testcases = 2452
+[39933.99 sec] Testcases to mutate: Interesting:[] | Just generated: [[2450, 3], [2451, 1]]
+[39935.76 sec] Mutation done | Total testcases = 2456
+[39990.27 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[39990.29 sec] Mutation done | Total testcases = 2456
+[40003.85 sec] Generated 4 testcases | Total testcases = 2460
+[40056.42 sec] Testcases to mutate: Interesting:[] | Just generated: [[2456, 4], [2457, 1], [2458, 4], [2459, 3]]
+[40058.21 sec] Mutation done | Total testcases = 2472
+[40113.68 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[40113.7 sec] Mutation done | Total testcases = 2472
+[40169.13 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[40169.14 sec] Mutation done | Total testcases = 2472
+[40219.75 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[40219.77 sec] Mutation done | Total testcases = 2472
+[40232.86 sec] Generated 4 testcases | Total testcases = 2476
+[40288.26 sec] Testcases to mutate: Interesting:[] | Just generated: [[2472, 4], [2473, 3], [2474, 0], [2475, 2]]
+[40289.02 sec] Mutation done | Total testcases = 2485
+[40337.88 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[40337.9 sec] Mutation done | Total testcases = 2485
+[40390.1 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[40390.13 sec] Mutation done | Total testcases = 2485
+[40399.81 sec] Generated 3 testcases | Total testcases = 2488
+[40451.8 sec] Testcases to mutate: Interesting:[] | Just generated: [[2485, 0], [2486, 4], [2487, 2]]
+[40452.1 sec] Mutation done | Total testcases = 2494
+[40500.33 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[40500.35 sec] Mutation done | Total testcases = 2494
+[40506.44 sec] Generated 2 testcases | Total testcases = 2496
+[40557.22 sec] Testcases to mutate: Interesting:[] | Just generated: [[2494, 1], [2495, 2]]
+[40557.38 sec] Mutation done | Total testcases = 2499
+[40560.69 sec] Generated 1 testcases | Total testcases = 2500
+[40627.68 sec] Testcases to mutate: Interesting:[] | Just generated: [[2499, 1]]
+[40627.87 sec] Mutation done | Total testcases = 2501
+[40648.16 sec] Generated 3 testcases | Total testcases = 2504
+[40726.48 sec] Testcases to mutate: Interesting:[] | Just generated: [[2501, 3], [2502, 2], [2503, 3]]
+[40730.12 sec] Mutation done | Total testcases = 2512
+[40810.94 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[40811.0 sec] Mutation done | Total testcases = 2512
+[40884.86 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[40885.67 sec] Mutation done | Total testcases = 2512
+[40910.18 sec] Generated 4 testcases | Total testcases = 2516
+[40991.89 sec] Testcases to mutate: Interesting:[] | Just generated: [[2512, 2], [2513, 3], [2514, 4], [2515, 1]]
+[40995.05 sec] Mutation done | Total testcases = 2526
+[41049.2 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[41049.22 sec] Mutation done | Total testcases = 2526
+[41101.13 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[41101.31 sec] Mutation done | Total testcases = 2526
+[41108.35 sec] Generated 2 testcases | Total testcases = 2528
+[41162.06 sec] Testcases to mutate: Interesting:[] | Just generated: [[2526, 4], [2527, 3]]
+[41163.49 sec] Mutation done | Total testcases = 2535
+[41219.81 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[41219.85 sec] Mutation done | Total testcases = 2535
+[41223.56 sec] Generated 1 testcases | Total testcases = 2536
+[41280.8 sec] Testcases to mutate: Interesting:[] | Just generated: [[2535, 4]]
+[41281.1 sec] Mutation done | Total testcases = 2540
+[41337.9 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[41337.98 sec] Mutation done | Total testcases = 2540
+[41351.81 sec] Generated 4 testcases | Total testcases = 2544
+[41404.4 sec] Testcases to mutate: Interesting:[] | Just generated: [[2540, 0], [2541, 2], [2542, 0], [2543, 0]]
+[41404.55 sec] Mutation done | Total testcases = 2546
+[41411.9 sec] Generated 2 testcases | Total testcases = 2548
+[41461.2 sec] Testcases to mutate: Interesting:[] | Just generated: [[2546, 2], [2547, 0]]
+[41461.36 sec] Mutation done | Total testcases = 2550
+[41469.14 sec] Generated 2 testcases | Total testcases = 2552
+[41523.08 sec] Testcases to mutate: Interesting:[] | Just generated: [[2550, 2], [2551, 1]]
+[41523.39 sec] Mutation done | Total testcases = 2555
+[41526.83 sec] Generated 1 testcases | Total testcases = 2556
+[41575.33 sec] Testcases to mutate: Interesting:[] | Just generated: [[2555, 2]]
+[41576.05 sec] Mutation done | Total testcases = 2558
+[41582.92 sec] Generated 2 testcases | Total testcases = 2560
+[41630.77 sec] Testcases to mutate: Interesting:[] | Just generated: [[2558, 0], [2559, 0]]
+[41630.78 sec] Mutation done | Total testcases = 2560
+[41645.62 sec] Generated 4 testcases | Total testcases = 2564
+[41694.49 sec] Testcases to mutate: Interesting:[] | Just generated: [[2560, 3], [2561, 0], [2562, 4], [2563, 0]]
+[41695.47 sec] Mutation done | Total testcases = 2571
+[41748.0 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[41748.04 sec] Mutation done | Total testcases = 2571
+[41753.98 sec] Generated 1 testcases | Total testcases = 2572
+[41845.53 sec] Testcases to mutate: Interesting:[] | Just generated: [[2571, 2]]
+[41845.93 sec] Mutation done | Total testcases = 2574
+[41857.46 sec] Generated 2 testcases | Total testcases = 2576
+[41929.58 sec] Testcases to mutate: Interesting:[] | Just generated: [[2574, 0], [2575, 3]]
+[41930.65 sec] Mutation done | Total testcases = 2579
+[41938.35 sec] Generated 1 testcases | Total testcases = 2580
+[42019.22 sec] Testcases to mutate: Interesting:[] | Just generated: [[2579, 0]]
+[42019.46 sec] Mutation done | Total testcases = 2580
+[42045.38 sec] Generated 4 testcases | Total testcases = 2584
+[42098.25 sec] Testcases to mutate: Interesting:[] | Just generated: [[2580, 4], [2581, 2], [2582, 3], [2583, 0]]
+[42099.36 sec] Mutation done | Total testcases = 2593
+[42146.85 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[42146.89 sec] Mutation done | Total testcases = 2593
+[42195.2 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[42195.21 sec] Mutation done | Total testcases = 2593
+[42205.08 sec] Generated 3 testcases | Total testcases = 2596
+[42256.14 sec] Testcases to mutate: Interesting:[] | Just generated: [[2593, 1], [2594, 2], [2595, 2]]
+[42257.1 sec] Mutation done | Total testcases = 2601
+[42309.37 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[42309.41 sec] Mutation done | Total testcases = 2601
+[42319.55 sec] Generated 3 testcases | Total testcases = 2604
+[42368.15 sec] Testcases to mutate: Interesting:[] | Just generated: [[2601, 4], [2602, 3], [2603, 2]]
+[42369.3 sec] Mutation done | Total testcases = 2613
+[42417.69 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[42417.71 sec] Mutation done | Total testcases = 2613
+[42468.44 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[42468.47 sec] Mutation done | Total testcases = 2613
+[42477.79 sec] Generated 3 testcases | Total testcases = 2616
+[42529.02 sec] Testcases to mutate: Interesting:[] | Just generated: [[2613, 2], [2614, 2], [2615, 1]]
+[42529.46 sec] Mutation done | Total testcases = 2621
+[42581.19 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[42581.25 sec] Mutation done | Total testcases = 2621
+[42590.07 sec] Generated 3 testcases | Total testcases = 2624
+[42640.16 sec] Testcases to mutate: Interesting:[] | Just generated: [[2621, 1], [2622, 1], [2623, 2]]
+[42641.1 sec] Mutation done | Total testcases = 2628
+[42689.62 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[42689.64 sec] Mutation done | Total testcases = 2628
+[42706.13 sec] Generated 4 testcases | Total testcases = 2632
+[42779.24 sec] Testcases to mutate: Interesting:[] | Just generated: [[2628, 4], [2629, 1], [2630, 1], [2631, 0]]
+[42780.18 sec] Mutation done | Total testcases = 2638
+[42867.28 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[42867.47 sec] Mutation done | Total testcases = 2638
+[42879.08 sec] Generated 2 testcases | Total testcases = 2640
+[42952.94 sec] Testcases to mutate: Interesting:[] | Just generated: [[2638, 0], [2639, 3]]
+[42953.2 sec] Mutation done | Total testcases = 2643
+[42958.44 sec] Generated 1 testcases | Total testcases = 2644
+[43028.03 sec] Testcases to mutate: Interesting:[] | Just generated: [[2643, 4]]
+[43028.81 sec] Mutation done | Total testcases = 2648
+[43082.96 sec] Testcases to mutate: Interesting:[] | Just generated: []
+[43082.98 sec] Mutation done | Total testcases = 2648
+[43097.56 sec] Generated 4 testcases | Total testcases = 2652
+[43145.17 sec] Testcases to mutate: Interesting:[] | Just generated: [[2648, 2], [2649, 4], [2650, 2], [2651, 3]]
+[43147.19 sec] Mutation done | Total testcases = 2663

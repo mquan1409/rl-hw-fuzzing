@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+/build/
+/cva6-matched-chipyard17/work/
+/cva6-matched-chipyard17/results/
+/cva6-joint-arms-chipyard17/results/
+/smoke-*/

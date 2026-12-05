@@ -1,0 +1,5 @@
+# Python 3.11. Install CPU PyTorch separately for DQN (see README).
+numpy==2.4.6
+jsonlines==4.0.0
+attrs==26.1.0
+tqdm==4.70.1

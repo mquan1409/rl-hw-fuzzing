@@ -1,0 +1,47 @@
+{
+  "policy": "dqn",
+  "seed": 46,
+  "variants": null,
+  "continuous": true,
+  "schedule_tests": 100000,
+  "child_budget": null,
+  "operator_order": [
+    "bitflip_1",
+    "bitflip_2",
+    "bitflip_4",
+    "arith_8",
+    "arith_16",
+    "random_8",
+    "byte_flip",
+    "byte_flip_16",
+    "random_8_any",
+    "delete",
+    "clone",
+    "opcode_mut"
+  ],
+  "corpus": [
+    {
+      "name": "seed-0000.hex",
+      "sha256": "61df4110e76cfc367274beee5df1da025fee8f93b466c464d816202476f4ff39"
+    },
+    {
+      "name": "seed-0001.hex",
+      "sha256": "5c6ea7c1aa7560f0be8443925d1dbf52ecde2320d82ef72ab84e18d3e6b458fb"
+    },
+    {
+      "name": "seed-0002.hex",
+      "sha256": "a49dc0fb56d120978ac85a2d817551b884ddff03cc73afb0f3a64d066f5051d4"
+    },
+    {
+      "name": "seed-0003.hex",
+      "sha256": "a384f62fb7d54ae03d956bece684d0423e9e3136de994e317818b3227ddba5bc"
+    }
+  ],
+  "universe": {
+    "line": 6183,
+    "branch": 11147,
+    "cond": 44943,
+    "fsm": 199,
+    "tgl": 335978
+  }
+}
